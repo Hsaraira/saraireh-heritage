@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Saraireh of Karak — an archival heritage site tracing the tribe's migration from Yemen to Jordan, its notable figures, and its role in the 1910 Karak Revolt." />
+  <title>The Saraireh of Karak — الصرايرة من الكرك</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="topnav" aria-label="Primary">
+  <div class="nav-inner">
+    <a href="#home" class="nav-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2 L3 7 L12 12 L21 7 Z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3 12 L12 17 L21 12" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3 17 L12 22 L21 17" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+      </span>
+      <span class="brand-en">Saraireh of Karak</span>
+      <span class="brand-ar" lang="ar" dir="rtl">الصرايرة</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#context">Context</a></li>
+      <li><a href="#origins">Origins</a></li>
+      <li><a href="#map">Map</a></li>
+      <li><a href="#tree">Tree</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#figures">Figures</a></li>
+      <li><a href="#revolt">1910</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ul>
+    <div class="lang-toggle" role="group" aria-label="Language display">
+      <button type="button" data-lang-mode="both" aria-pressed="true" title="Both languages (default)">Both</button>
+      <button type="button" data-lang-mode="en"   aria-pressed="false" title="English only">EN</button>
+      <button type="button" data-lang-mode="ar"   aria-pressed="false" title="Arabic only" lang="ar" dir="rtl">ع</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HOME / HERO ============ -->
+<header id="home" class="hero" role="banner">
+  <div class="hero-frame" aria-hidden="true">
+    <svg class="hero-corner tl" viewBox="0 0 80 80"><path d="M2 78 V10 Q2 2 10 2 H78" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="10" cy="10" r="2.5" fill="currentColor"/></svg>
+    <svg class="hero-corner tr" viewBox="0 0 80 80"><path d="M78 78 V10 Q78 2 70 2 H2" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="70" cy="10" r="2.5" fill="currentColor"/></svg>
+    <svg class="hero-corner bl" viewBox="0 0 80 80"><path d="M2 2 V70 Q2 78 10 78 H78" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="10" cy="70" r="2.5" fill="currentColor"/></svg>
+    <svg class="hero-corner br" viewBox="0 0 80 80"><path d="M78 2 V70 Q78 78 70 78 H2" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="70" cy="70" r="2.5" fill="currentColor"/></svg>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow">A family archive · أرشيف عائلي</p>
+
+    <svg class="fleuron" viewBox="0 0 220 28" aria-hidden="true">
+      <path d="M0 14 H75" stroke="currentColor" stroke-width="0.8" fill="none"/>
+      <path d="M145 14 H220" stroke="currentColor" stroke-width="0.8" fill="none"/>
+      <path d="M110 6 L118 14 L110 22 L102 14 Z" fill="currentColor" opacity="0.85"/>
+      <circle cx="85" cy="14" r="1.4" fill="currentColor"/>
+      <circle cx="135" cy="14" r="1.4" fill="currentColor"/>
+      <path d="M90 14 Q100 8 110 8 Q120 8 130 14" stroke="currentColor" stroke-width="0.7" fill="none"/>
+      <path d="M90 14 Q100 20 110 20 Q120 20 130 14" stroke="currentColor" stroke-width="0.7" fill="none"/>
+    </svg>
+
+    <h1 class="masthead">
+      <span class="masthead-en">The Saraireh of Karak</span>
+      <span class="masthead-ar" lang="ar" dir="rtl">الصرايرة من الكرك</span>
+    </h1>
+    <p class="subtitle">
+      <span>From Yemen to Jordan</span>
+      <span class="divider-small" aria-hidden="true">❖</span>
+      <span lang="ar" dir="rtl">من اليمن إلى الأردن</span>
+    </p>
+
+    <svg class="fleuron flip" viewBox="0 0 220 28" aria-hidden="true">
+      <path d="M0 14 H75" stroke="currentColor" stroke-width="0.8" fill="none"/>
+      <path d="M145 14 H220" stroke="currentColor" stroke-width="0.8" fill="none"/>
+      <path d="M110 6 L118 14 L110 22 L102 14 Z" fill="currentColor" opacity="0.85"/>
+      <circle cx="85" cy="14" r="1.4" fill="currentColor"/>
+      <circle cx="135" cy="14" r="1.4" fill="currentColor"/>
+      <path d="M90 14 Q100 8 110 8 Q120 8 130 14" stroke="currentColor" stroke-width="0.7" fill="none"/>
+      <path d="M90 14 Q100 20 110 20 Q120 20 130 14" stroke="currentColor" stroke-width="0.7" fill="none"/>
+    </svg>
+
+    <blockquote class="hero-quote">
+      <p data-lang="en">"Al Karak is a very strongly fortified castle on the borders of Syria, towards Balka province, and in the mountains."</p>
+      <p class="hero-quote-ar" lang="ar" dir="rtl">«الكرك حصنٌ مشهورٌ حصينٌ جدّاً في طرف الشام من ناحية البلقاء وفي الجبال.»</p>
+      <cite data-lang="en">— Yaqut al-Hamawi, <i>Mu'jam al-Buldan</i>, c. 1220</cite>
+      <cite class="hero-cite-ar" lang="ar" dir="rtl">— ياقوت الحموي، معجم البلدان، نحو ١٢٢٠م</cite>
+    </blockquote>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Read the archive</span>
+      <span class="arrow">↓</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HISTORIC CONTEXT ============ -->
+<section id="context" class="section section-context">
+  <div class="section-inner">
+    <p class="section-eyebrow">Prologue.</p>
+    <h2 class="section-title">
+      <span>The land before the tribe</span>
+      <span lang="ar" dir="rtl">الأرض قبل القبيلة</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+    <p class="section-lede" id="context-intro"></p>
+
+    <ol class="eras" id="eras-list"></ol>
+  </div>
+</section>
+
+<!-- ============ ORIGINS ============ -->
+<section id="origins" class="section section-origins">
+  <div class="section-inner">
+    <p class="section-eyebrow">I.</p>
+    <h2 class="section-title">
+      <span>Origins</span>
+      <span lang="ar" dir="rtl">الأصول</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+
+    <p class="lede" id="origins-intro"></p>
+
+    <div class="callout">
+      <p class="callout-label">The source monograph</p>
+      <p id="origins-monograph"></p>
+    </div>
+
+    <h3 class="subhead">
+      <span>Yemeni roots, a westward migration, and the name itself</span>
+      <span lang="ar" dir="rtl">الجذور اليمنية</span>
+    </h3>
+    <div id="origins-yemen"></div>
+
+    <h3 class="subhead">
+      <span>From Palestine into Transjordan</span>
+      <span lang="ar" dir="rtl">من فلسطين إلى شرق الأردن</span>
+    </h3>
+    <div id="origins-palestine"></div>
+  </div>
+</section>
+
+<!-- ============ MIGRATION MAP ============ -->
+<section id="map" class="section section-map">
+  <div class="section-inner">
+    <p class="section-eyebrow">II.</p>
+    <h2 class="section-title">
+      <span>The Migration</span>
+      <span lang="ar" dir="rtl">خط الهجرة</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+    <p class="section-lede" id="map-note"></p>
+
+    <div class="map-frame">
+      <svg class="migration-svg" id="migration-svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" aria-labelledby="map-title">
+        <title id="map-title">Saraireh migration route from Yemen to Karak</title>
+
+        <!-- compass rose -->
+        <g class="compass" transform="translate(92,8)">
+          <circle r="3.5" fill="none" stroke="currentColor" stroke-width="0.2" opacity="0.5"/>
+          <path d="M0 -3 L0.7 0 L0 3 L-0.7 0 Z" fill="currentColor" opacity="0.7"/>
+          <text x="0" y="-4.3" text-anchor="middle" font-size="2" fill="currentColor" opacity="0.7">N</text>
+        </g>
+
+        <!-- stylized landmass strokes (schematic, not a real map) -->
+        <g class="land" opacity="0.18">
+          <path d="M10 20 Q20 15 30 22 Q40 28 50 25 Q55 22 60 25 Q65 30 62 40 Q58 50 55 55 Q52 65 55 75 Q58 85 55 92 L10 92 Q8 85 10 75 Q12 65 8 55 Q6 45 10 35 Z" fill="currentColor"/>
+        </g>
+        <g class="sea" opacity="0.08">
+          <path d="M30 60 Q40 55 45 65 Q48 75 42 85 Q38 92 32 90 Q28 82 30 72 Z" fill="#3a5a6e"/>
+        </g>
+      </svg>
+    </div>
+
+    <ol class="map-legend" id="map-legend"></ol>
+  </div>
+</section>
+
+<!-- ============ TRIBAL TREE ============ -->
+<section id="tree" class="section section-tree">
+  <div class="section-inner">
+    <p class="section-eyebrow">III.</p>
+    <h2 class="section-title">
+      <span>The Tribal Tree</span>
+      <span lang="ar" dir="rtl">شجرة القبيلة</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+
+    <p class="tree-note" id="tree-note"></p>
+
+    <div class="tree" id="tree-container" aria-label="Saraireh family tree"></div>
+
+    <div class="tree-legend">
+      <div class="legend-item"><span class="swatch swatch-main"></span>Documented line</div>
+      <div class="legend-item"><span class="swatch swatch-saleh"></span>Saleh's branch (user's family — placeholder)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIMELINE ============ -->
+<section id="timeline" class="section section-timeline">
+  <div class="section-inner">
+    <p class="section-eyebrow">IV.</p>
+    <h2 class="section-title">
+      <span>Timeline</span>
+      <span lang="ar" dir="rtl">الخط الزمني</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+    <p class="section-lede">
+      <span data-lang="en">Tap any entry to expand the full account. Every date below is drawn from the published record cited in the Source Notes.</span>
+      <span lang="ar" dir="rtl" class="section-lede-ar">انقر على أيّ مدخل ليتوسّع السرد كاملاً. وكلّ تاريخٍ مذكور أدناه مستقى من السجلّ المنشور والمحال إليه في «المراجع».</span>
+    </p>
+
+    <ol class="timeline-list" id="timeline-list"></ol>
+  </div>
+</section>
+
+<!-- ============ FIGURES ============ -->
+<section id="figures" class="section section-figures">
+  <div class="section-inner">
+    <p class="section-eyebrow">V.</p>
+    <h2 class="section-title">
+      <span>Notable Figures</span>
+      <span lang="ar" dir="rtl">رجال القبيلة</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+    <p class="section-lede">
+      <span data-lang="en">Tap a card to read the full biography.</span>
+      <span lang="ar" dir="rtl" class="section-lede-ar">انقر على البطاقة لتقرأ السيرة كاملة.</span>
+    </p>
+
+    <div class="figure-grid" id="figure-grid"></div>
+  </div>
+</section>
+
+<!-- ============ 1910 REVOLT ============ -->
+<section id="revolt" class="section section-revolt">
+  <div class="section-inner">
+    <p class="section-eyebrow">VI.</p>
+    <h2 class="section-title">
+      <span>The 1910 Karak Revolt</span>
+      <span lang="ar" dir="rtl">هيّاة الكرك ١٩١٠</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+
+    <p class="section-lede" id="revolt-intro"></p>
+
+    <div class="revolt-columns">
+      <div class="revolt-col">
+        <h3 class="revolt-subhead">
+          <span>The martyrs</span>
+          <span lang="ar" dir="rtl">الشهداء</span>
+        </h3>
+        <ul class="revolt-list martyrs" id="revolt-martyrs"></ul>
+      </div>
+      <div class="revolt-col">
+        <h3 class="revolt-subhead">
+          <span>The imprisoned</span>
+          <span lang="ar" dir="rtl">الأسرى</span>
+        </h3>
+        <ul class="revolt-list imprisoned" id="revolt-imprisoned"></ul>
+      </div>
+    </div>
+    <p class="revolt-outro" id="revolt-outro"></p>
+  </div>
+</section>
+
+<!-- ============ FIVE TRIBES ============ -->
+<section id="five-tribes" class="section section-fivetribes">
+  <div class="section-inner">
+    <p class="section-eyebrow">VII.</p>
+    <h2 class="section-title">
+      <span>The Five Tribes of Karak</span>
+      <span lang="ar" dir="rtl">عشائر الكرك الخمس</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+    <p class="section-lede" id="fivetribes-intro"></p>
+
+    <div class="tribe-grid" id="tribe-grid"></div>
+  </div>
+</section>
+
+<!-- ============ SOURCES & DISPUTES ============ -->
+<section id="sources" class="section section-sources">
+  <div class="section-inner">
+    <p class="section-eyebrow">VIII.</p>
+    <h2 class="section-title">
+      <span>Source Notes &amp; Open Questions</span>
+      <span lang="ar" dir="rtl">المراجع والخلافات</span>
+    </h2>
+    <p class="divider" aria-hidden="true">❖ ❖ ❖</p>
+    <p class="section-lede">
+      <span data-lang="en">Each factual claim on this site cites back to one of the sources below. Where the record is contested, the disagreements are named honestly rather than smoothed over.</span>
+      <span lang="ar" dir="rtl" class="section-lede-ar">كلّ دعوى واقعية في هذا الموقع محالٌ إسنادها إلى أحد المصادر المذكورة أدناه. وحيث يكون السجلّ محلّ خلاف، يُذكر الخلاف صراحةً لا تمليحاً.</span>
+    </p>
+
+    <h3 class="subhead">
+      <span>Sources consulted</span>
+      <span lang="ar" dir="rtl">المصادر</span>
+    </h3>
+    <ul class="sources-list" id="sources-list"></ul>
+
+    <h3 class="subhead">
+      <span>Three open questions</span>
+      <span lang="ar" dir="rtl">ثلاثة خلافات</span>
+    </h3>
+    <ol class="disputes-list" id="disputes-list"></ol>
+  </div>
+</section>
+
+<!-- ============ FIGURE MODAL ============ -->
+<div class="modal" id="figure-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+  <div class="modal-backdrop" data-close="modal"></div>
+  <article class="modal-card">
+    <button class="modal-close" aria-label="Close" data-close="modal">&times;</button>
+    <p class="modal-ar" id="modal-ar" lang="ar" dir="rtl"></p>
+    <h3 class="modal-title" id="modal-title"></h3>
+    <p class="modal-dates" id="modal-dates"></p>
+    <p class="modal-body" id="modal-body"></p>
+    <p class="modal-sources"><span>Sources:</span> <span id="modal-sources"></span></p>
+  </article>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <p class="footer-ornament" aria-hidden="true">❖</p>
+  <p class="footer-line">Compiled from the research on record · <span lang="ar" dir="rtl">جُمع من المصادر المنشورة</span></p>
+  <p class="footer-line footer-small">Edit <code>content.json</code> to extend any section — including Saleh's branch.</p>
+</footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

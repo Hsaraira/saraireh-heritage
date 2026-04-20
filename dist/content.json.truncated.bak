@@ -1,0 +1,1485 @@
+{
+  "meta": {
+    "titleEn": "The Saraireh of Karak",
+    "titleAr": "الصرايرة من الكرك",
+    "subtitleEn": "From Yemen to Jordan",
+    "subtitleAr": "من اليمن إلى الأردن",
+    "heroQuote": "Al Karak is a very strongly fortified castle on the borders of Syria, towards Balka province, and in the mountains.",
+    "heroQuoteAr": "الكرك حصنٌ مشهورٌ حصينٌ جدّاً في طرف الشام من ناحية البلقاء وفي الجبال.",
+    "heroQuoteAttribution": "Yaqut al-Hamawi, Mu'jam al-Buldan, c. 1220",
+    "heroQuoteAttributionAr": "ياقوت الحموي، معجم البلدان، نحو ١٢٢٠م"
+  },
+  "historicContext": {
+    "intro": "Long before a single Saraireh crossed the Jordan from the Hebron Hills, the land they would settle had already been fought over for three thousand years. This is the country of Kir of Moab, of Nabataean caravans, of the first Muslim march against Byzantium, of a Crusader castle that commanded the King's Highway, of Saladin's Ayyubid reconquest, and of a late-Ottoman mutasarrifate that re-asserted central authority in the very decade Sheikh Yahya bin Dakhlallah sat on the founding Karak Municipal Council.",
+    "introAr": "قبل أن يعبُر واحدٌ من الصرايرة نهر الأردن آتياً من جبال الخليل بقرونٍ طويلة، كانت الأرضُ التي سيستقرّ فيها قد خاضت صراعاتٍ متعاقبة على مدى ثلاثة آلاف عام. هذه هي بلاد «قير موآب»، ودربُ قوافل الأنباط، وميدانُ أوّل زحفٍ إسلامي على الروم، وموقعُ قلعةٍ صليبيةٍ هيمنت على طريق الملوك، ومسرحُ استرداد صلاح الدين الأيوبي، وموطنُ المتصرّفية العثمانية المتأخّرة التي بسطت السلطة المركزية في العقد نفسه الذي جلس فيه الشيخ يحيى بن دخل الله في مجلس بلدية الكرك المؤسِّس.",
+    "eras": [
+      {
+        "period": "c. 9th century BCE",
+        "label": "Moab",
+        "labelAr": "مؤاب",
+        "title": "Kir of Moab, capital of the kingdom",
+        "titleAr": "قير موآب — عاصمة المملكة",
+        "description": "The site of present-day Karak is the Kir-hareseth (or Kir of Moab) of the Hebrew Bible — capital of the Moabite kingdom and stronghold of King Mesha, whose revolt against Israel is recorded on the Mesha Stele (c. 840 BCE) and echoed in 2 Kings 3 and Isaiah 15–16. Mu'tah lies in the same Moabite plateau.",
+        "descriptionAr": "موقع مدينة الكرك الحالي هو «قير حارسة» أو «قير موآب» المذكور في الكتاب العبري، عاصمة مملكة موآب ومعقل الملك ميشع، الذي سُجِّل تمرّده على إسرائيل في نصب ميشع (نحو ٨٤٠ قبل الميلاد) وأُشير إليه في سفر الملوك الثاني ٣ وسفر إشعياء ١٥–١٦. وتقع مؤتة على الهضبة الموآبية نفسها."
+      },
+      {
+        "period": "4th c. BCE – 2nd c. CE",
+        "label": "Nabataeans",
+        "labelAr": "الأنباط",
+        "title": "Nabataean and Roman presence",
+        "titleAr": "الوجود النبطي ثمّ الروماني",
+        "description": "The plateau south of Karak fell within the Nabataean trade network centered on Petra, carrying incense and spices north. After Trajan's annexation in 106 CE, the region became part of the Roman province of Arabia Petraea, and the King's Highway was rebuilt as the Via Nova Traiana — the same route the Crusaders later tried to strangle from Kerak.",
+        "descriptionAr": "دخلت الهضبة الواقعة جنوب الكرك في شبكة التجارة النبطية المتمحورة حول البتراء، تمرّ عبرها قوافل اللبان والتوابل المتّجهة شمالاً. وبعد أن ضمّها الإمبراطور تراجان إلى الدولة الرومانية عام ١٠٦م، صارت المنطقة جزءاً من ولاية العربية البتراء، وأُعيد شقّ طريق الملوك القديم باسم «فيا نوفا تراياناVia Nova Traiana» — وهو الطريق ذاته الذي حاول الصليبيون لاحقاً خنقه من قلعة الكرك."
+      },
+      {
+        "period": "Jumada al-Awwal, 8 AH / September 629 CE",
+        "label": "Mu'tah",
+        "labelAr": "مؤتة",
+        "title": "The Battle of Mu'tah — Islam's first clash with Byzantium",
+        "titleAr": "غزوة مؤتة — أول لقاء بين المسلمين والروم",
+        "description": "At Mu'tah itself, the nascent Muslim state met the Byzantine Empire and its Ghassanid allies in battle for the first time. Three commanders appointed by the Prophet fell in succession — Zayd ibn Haritha, Ja'far ibn Abi Talib (Ja'far al-Tayyar), and Abdullah ibn Rawahah — before Khalid ibn al-Walid took the standard and organized an orderly withdrawal that earned him the title Sayf Allah (\"Sword of God\"). The shrines of Ja'far, Zayd, and Abdullah remain in Mu'tah today.",
+        "descriptionAr": "في مؤتة ذاتها التقت الدولة الإسلامية الناشئة بالإمبراطورية البيزنطية وحلفائها الغساسنة في أوّل قتال لها معها. استُشهد القادة الثلاثة الذين عيّنهم النبي صلى الله عليه وسلم تتابعاً — زيد بن حارثة، وجعفر بن أبي طالب (جعفر الطيّار)، وعبد الله بن رواحة — ثم أمسك خالد بن الوليد اللواء ونظّم انسحاباً منضبطاً كسب به لقب سيف الله. وما زالت مقامات جعفر وزيد وعبد الله قائمةً في مؤتة إلى اليوم."
+      },
+      {
+        "period": "c. 1142 CE",
+        "label": "Crusader",
+        "labelAr": "القلعة الصليبية",
+        "title": "Kerak Castle rises on the spur",
+        "titleAr": "قلعة الكرك تعلو النتوء الصخري",
+        "description": "Pagan the Butler (Payen le Bouteiller), Lord of Oultrejourdain, built the great Crusader castle of Kerak in or around 1142, set on a narrow spur above the caravan route. The infamous Reynald of Châtillon used it as a base to raid Mecca- and Medina-bound pilgrim caravans — raids that gave Saladin direct cause for war.",
+        "descriptionAr": "شيّد بايان الساقي (Payen le Bouteiller)، صاحب إمارة ما وراء الأردن الصليبية، قلعة الكرك الكبرى نحو عام ١١٤٢م على نتوءٍ صخريٍ ضيّق يُشرف على طريق القوافل. واتّخذها أرناط صاحب الكرك قاعدةً يشنّ منها الغارات على قوافل الحجاج المتّجهة إلى مكة والمدينة — وهي الغارات التي أعطت صلاح الدين مسوِّغاً مباشراً للحرب."
+      },
+      {
+        "period": "1220",
+        "label": "Yaqut",
+        "labelAr": "ياقوت الحموي",
+        "title": "Yaqut al-Hamawi describes Karak",
+        "titleAr": "ياقوت الحموي يصف الكرك",
+        "description": "The geographer Yaqut al-Hamawi (c. 1179–1229), whose Mu'jam al-Buldan is the definitive medieval geographical dictionary of the Arab world, records Karak as \"a very strongly fortified castle on the borders of Syria, towards Balka province, and in the mountains.\"",
+        "descriptionAr": "يذكر الجغرافي ياقوت الحموي (نحو ١١٧٩–١٢٢٩م)، صاحب «معجم البلدان» الذي يُعدّ المرجع الجغرافي الأشهر في العصر الوسيط العربي، أنّ الكرك «حصن مشهور حصين جداً من ناحية البلقاء في طرف الشام من جهة جبال الشراة»."
+      },
+      {
+        "period": "November 1188",
+        "label": "Saladin",
+        "labelAr": "صلاح الدين",
+        "title": "Saladin takes Karak",
+        "titleAr": "صلاح الدين يفتح الكرك",
+        "description": "After the crushing Ayyubid victory at Hattin (July 1187), Karak itself fell to Saladin in November 1188 following a long blockade. It became an Ayyubid and later Mamluk stronghold — and, during the Bahri Mamluk period, a place of refuge for sultans and a secondary administrative center.",
+        "descriptionAr": "بعد النصر الأيوبي الساحق في معركة حطين (تموز ١١٨٧م)، سقطت الكرك بيد صلاح الدين الأيوبي في تشرين الثاني ١١٨٨م إثر حصارٍ مطوّل. فغدت معقلاً أيوبياً ثم مملوكياً، وصارت في العصر المملوكي البحري ملاذاً للسلاطين ومركزاً إدارياً ثانوياً."
+      },
+      {
+        "period": "1250 – 1516",
+        "label": "Mamluk",
+        "labelAr": "العصر المملوكي",
+        "title": "Mamluk Karak",
+        "titleAr": "الكرك في العصر المملوكي",
+        "description": "Under the Mamluks, Karak was important enough that several sultans retreated there in times of crisis. The castle was enlarged and strengthened, and the town remained a district (niyaba) center on the main overland route from Egypt to Syria.",
+        "descriptionAr": "بلغت الكرك في عهد المماليك من الأهمية أنّ عدداً من السلاطين لجؤوا إليها وقت الشدّة، فوُسِّعت قلعتها وعُزِّزت أسوارها، وظلّت المدينة مركزَ «نيابة» على الطريق البرّي الرئيسي بين مصر والشام."
+      },
+      {
+        "period": "1516 – 1918",
+        "label": "Ottoman",
+        "labelAr": "العهد العثماني",
+        "title": "Ottoman rule, loose to tight",
+        "titleAr": "الحكم العثماني — من الرخو إلى المحكم",
+        "description": "Nominally Ottoman after Sultan Selim I's 1516–17 conquest of the Mamluk territories, Karak spent much of the Ottoman period under only light central supervision, often effectively administered by the strongest local tribal shuyukh. In 1893 the Ottomans re-asserted direct control by establishing the Karak mutasarrifate and the municipal council on which Sheikh Yahya bin Dakhlallah sat — the setting in which the Saraireh enter the documentary record of the modern Jordanian state.",
+        "descriptionAr": "خضعت الكرك اسماً للدولة العثمانية بعد فتح السلطان سليم الأول بلاد المماليك في عامَي ١٥١٦–١٥١٧، غير أنّها قضت معظم العهد العثماني بإدارة مركزية رخوة، يتولى فيها كبار شيوخ العشائر المحليين تسيير الشؤون فعلياً. وفي عام ١٨٩٣ أعادت الدولة العثمانية بسط سيطرتها المباشرة بإنشاء متصرفية الكرك وتشكيل مجلس البلدية الذي كان الشيخ يحيى بن دخل الله الصرايرة من أعضائه المؤسسين — وهو الإطار الذي يدخل فيه اسم الصرايرة سجلّ الدولة الأردنية الحديثة."
+      }
+    ]
+  },
+  "migrationMap": {
+    "note": "The Saraireh migration as recorded in the 2003 monograph and the derivative Al-Rai and community sources. Positions are schematic.",
+    "noteAr": "هجرة الصرايرة كما يحكيها كتاب البحث الصادر عام ٢٠٠٣ ومقالات صحيفة الرأي والمصادر العشائرية المشتقّة منه. والمواضع في الخريطة تخطيطية لا جغرافية دقيقة.",
+    "stops": [
+      {
+        "id": "yemen",
+        "label": "Ta'izz / Jabal Sarrar",
+        "labelAr": "تعز / جبل صرار",
+        "period": "pre-18th c.",
+        "x": 58,
+        "y": 88
+      },
+      {
+        "id": "amlaj",
+        "label": "Amlaj",
+        "labelAr": "أملج",
+        "period": "early 18th c.",
+        "x": 42,
+        "y": 60
+      },
+      {
+        "id": "gaza",
+        "label": "Gaza",
+        "labelAr": "غزة",
+        "period": "mid 18th c.",
+        "x": 18,
+        "y": 34
+      },
+      {
+        "id": "taffuh",
+        "label": "Taffuh, Hebron Hills",
+        "labelAr": "طفوح، جبال الخليل",
+        "period": "mid 18th c.",
+        "x": 25,
+        "y": 28
+      },
+      {
+        "id": "karak",
+        "label": "Karak / Mu'tah",
+        "labelAr": "الكرك / مؤتة",
+        "period": "later 18th c.",
+        "x": 38,
+        "y": 26
+      }
+    ]
+  },
+  "origins": {
+    "intro": "The Saraireh (الصرايرة) are a prominent Jordanian tribe concentrated in Mu'tah (مؤتة), Sul (سول), and Duwaykhla (الدويخلة, now al-Hashemiya) in Karak Governorate, with extensions throughout Jordan and documented kinship links to Palestine, Egypt, and Yemen.",
+    "introAr": "الصرايرة عشيرةٌ أردنيةٌ بارزة يتمركز وجودها في مؤتة وسول والدويخلة (المعروفة اليوم بالهاشمية) في محافظة الكرك، ولها امتدادات في سائر الأردن وصلاتُ نسبٍ موثَّقة في فلسطين ومصر واليمن.",
+    "monograph": {
+      "title": "Mu'tah wa-'Ashirat al-Saraireh: Bahth fi al-Makan wa-al-Sukkan",
+      "titleAr": "مؤتة وعشيرة الصرايرة: بحث في المكان والسكان",
+      "authors": "Sulayman Mad-Allah al-Saraireh & Mahmoud Muhammad al-Saraireh",
+      "year": "2003",
+      "note": "The core historical narrative traced in this site is anchored in this monograph, written by two researchers from within the tribe.",
+      "noteAr": "تستند الرواية التاريخية الرئيسة في هذا الموقع إلى هذا الكتاب الذي ألّفه باحثان من العشيرة نفسها."
+    },
+    "yemeniRoots": [
+      "The tribal historians trace a nomadic clan that lived around Jabal Sarrar (جبل صرار) in the Mawiya area of Ta'izz (تعز) province in Yemen. Descendants still live there today under the spelling \"al-Sarayira\" (السرايرة), because southern Arabian dialects inflect the emphatic ṣād to sīn.",
+      "Pushed north by drought and conflict in the first half of the 18th century, the clan settled first at Amlaj (أملج) on the northern Red Sea coast (in what is today Saudi Arabia's Tabuk region), then moved to Gaza (غزة).",
+      "A branch continued into Egypt while the main body dispersed across Palestine. The toponym Wadi Sarar (وادي صرار) near Lydda is attributed to them by the Saraireh historians, although the etymology is contested in Palestinian place-name literature."
+    ],
+    "yemeniRootsAr": [
+      "يتتبّع نسّابة العشيرة أثر عشيرةٍ بدويةٍ سكنت محيط جبل صرّار في منطقة ماوية بمحافظة تعز جنوبي اليمن، ولا يزال لها ذرّيةٌ هناك تُعرف اليوم باسم «السرايرة»، لأنّ اللهجات العربية الجنوبية تُبدل الصاد المفخّمة سيناً.",
+      "دفَع الجفافُ والنزاعاتُ العشيرةَ إلى الارتحال شمالاً في النصف الأول من القرن الثامن عشر، فاستقرّت أولاً في أملج على الساحل الشمالي للبحر الأحمر (ضمن منطقة تبوك في السعودية اليوم)، ثم انتقلت إلى غزة.",
+      "تابع بطنٌ منها الطريق إلى مصر، بينما تفرّق جُلّها في أرجاء فلسطين. ويُنسَب إليها اسم «وادي صرار» قرب مدينة اللد وفق رواية نسّابة الصرايرة، وإن كان هذا الاشتقاق محلّ خلافٍ في أدبيات الأعلام الجغرافية الفلسطينية."
+    ],
+    "palestineToJordan": [
+      "From Palestine, two brothers — Jabr (جبر) and Affash (عفاش) — left the village of Taffuh (طفوح) in the Hebron Hills for Transjordan. Affash settled in Na'ur (ناعور, southwest of Amman), founding the Afalshat (العفالشة).",
+      "Jabr, nicknamed Abu Sharbayn (أبو شربين, \"father of two mustaches\") for his distinctive facial hair, moved south to Karak.",
+      "Additional cadet branches attach to this same ancestry via the Akalik (الأكاليك) among Bani Hassan — a branch that merged into Abbad al-Subeihi — and, most importantly for Jordanian history, the Rawabdeh (الروابدة) of Irbid, who descend from Salman bin Ali ibn Jabr after he left Sul. The family of former Prime Minister Abdur-Ra'uf al-Rawabdeh (1939–2023) therefore shares a common ancestor with the Arab Saraireh."
+    ],
+    "palestineToJordanAr": [
+      "من فلسطين عبَر الأخَوان جبر وعفاش قريةَ طفوح في جبال الخليل إلى شرق الأردن. فاستقرّ عفاش في ناعور جنوبَ غرب عمّان، وهو الجدّ المؤسّس لعائلة «العفالشة».",
+      "أمّا جبر المُلقَّب بـ«أبي شربين» لكثافة شاربيه، فقد انحدر جنوباً إلى الكرك.",
+      "وتنتمي إلى النسب ذاته فروعٌ أخرى من بينها «الأكاليك» من بني حسن — وهو فرعٌ اندمج في عبّاد الصبيحي — والأهمّ في تاريخ الأردن: عشيرة الروابدة في إربد، المنحدرةُ من سلمان بن علي بن جبر بعد رحيله من سول. ومن هنا يتشاطر آل رئيس الوزراء الأسبق عبد الرؤوف الروابدة (١٩٣٩–٢٠٢٣) جدّاً مشتركاً مع الصرايرة في شرق الأردن."
+    ]
+  },
+  "tribalTree": {
+    "note": "Tap any name to reveal its details. The tree is recursive — every person has a `children` array in content.json, so family elders can extend either branch (Yahya's or Saleh's) as far as they wish, up toward the ancestors or down to the present day. Nodes are color-coded: neutral for shared ancestry, brass for Yahya's documented line, sage green for Saleh's line.",
+    "noteAr": "انقر على أيّ اسم لتُكشف تفاصيله. الشجرة تتبع بنيةً متعاقبة؛ لكلّ شخصٍ مصفوف «children» في ملفّ content.json، فبإمكان كبار الأسرة توسيع أيّ فرعٍ (يحيى أو صالح) ارتفاعاً نحو الأجداد أو نزولاً إلى الحاضر. وتُلوَّن العقد تلويناً دلالياً: محايدٌ للجذور المشتركة، ونحاسيٌّ لخطّ يحيى الموثَّق، وأخضرُ زيتونيٌّ لخطّ صالح.",
+    "legend": [
+      {
+        "key": "common",
+        "label": "Shared ancestry (documented)",
+        "labelAr": "الجذر المشترك الموثَّق"
+      },
+      {
+        "key": "yahya",
+        "label": "Yahya bin Dakhlallah's line",
+        "labelAr": "خطّ يحيى بن دخل الله"
+      },
+      {
+        "key": "saleh",
+        "label": "Saleh bin Dakhlallah's line (family to extend)",
+        "labelAr": "خطّ صالح بن دخل الله (يُستكمَل بواسطة الأسرة)"
+      },
+      {
+        "key": "ali",
+        "label": "Ali bin Jabr's line (Sul)",
+        "labelAr": "خطّ علي بن جبر (سول)"
+      },
+      {
+        "key": "affash",
+        "label": "Affash's line (Na'ur)",
+        "labelAr": "خطّ عفاش (ناعور)"
+      },
+      {
+        "key": "gap",
+        "label": "Generations not publicly traceable",
+        "labelAr": "أجيال لا يمكن تتبّعها في المصادر المنشورة"
+      }
+    ],
+    "root": {
+      "id": "salim-al-waheed",
+      "nameEn": "Salim al-Waheed",
+      "nameAr": "سالم الوحيد",
+      "role": "Earliest named ancestor in the oral tradition.",
+      "roleAr": "أقدم جدٍّ مذكورٍ في الرواية الشفهية للعشيرة.",
+      "branch": "common",
+      "children": [
+        {
+          "id": "jabr",
+          "nameEn": "Jabr (Abu Sharbayn)",
+          "nameAr": "جبر (أبو شربين)",
+          "role": "\"Father of two mustaches.\" Left Taffuh in the Hebron Hills for Karak, mid-18th century.",
+          "roleAr": "الملقّب بـ«أبي شربين» لكثافة شاربيه. غادر طفوح في جبال الخليل متوجّهاً إلى الكرك في منتصف القرن الثامن عشر.",
+          "branch": "common",
+          "children": [
+            {
+              "id": "dawud",
+              "nameEn": "Dawud (Dawud al-Akbar)",
+              "nameAr": "داود (داود الأكبر)",
+              "role": "Mu'tah line. All Saraireh of Mu'tah descend from him.",
+              "roleAr": "جدّ خطّ مؤتة؛ إليه يعود نسب جميع صرايرة مؤتة.",
+              "branch": "common",
+              "children": [
+                {
+                  "id": "hussein",
+                  "nameEn": "Hussein",
+                  "nameAr": "حسين",
+                  "role": "Ancestor of al-Hujuj (الحجوج) — so named because a forefather completed the hajj in an era when brigandage made the journey heroic.",
+                  "roleAr": "جدّ فخذ «الحجوج»، وسُمّوا بذلك لأنّ أحد أجدادهم أدّى فريضة الحجّ في زمنٍ كانت فيه قطّاع الطرق تجعل الرحلة مغامرةً بطولية.",
+                  "branch": "common",
+                  "children": []
+                },
+                {
+                  "id": "awda",
+                  "nameEn": "Awda",
+                  "nameAr": "عودة",
+                  "role": "Ancestor of Ayal Issa (عيال عيسى).",
+                  "roleAr": "جدّ فخذ «عيال عيسى».",
+                  "branch": "common",
+                  "children": []
+                },
+                {
+                  "id": "musa-son-of-dawud",
+                  "nameEn": "Musa",
+                  "nameAr": "موسى",
+                  "role": "Ancestor of Ayal Musa (عيال موسى), from whom the documented Mu'tah leadership line descends.",
+                  "roleAr": "جدّ فخذ «عيال موسى»؛ ومن نسله يتحدّر خطّ زعامة الصرايرة الموثَّق في مؤتة.",
+                  "branch": "common",
+                  "children": [
+                    {
+                      "id": "gap-musa-to-dakhlallah",
+                      "nameEn": "Several generations",
+                      "nameAr": "عدة أجيال",
+                      "role": "Not publicly traceable online. The full chain requires the 2003 Mad-Allah manuscript — referenced in the olominassb genealogy library as entry #874 — rather than secondary reporting.",
+                      "roleAr": "أجيالٌ لا يمكن تتبّعها عبر المصادر المنشورة على الإنترنت؛ ويستلزم استكمال السلسلة الرجوع مباشرةً إلى مخطوط مدّ الله عام ٢٠٠٣، المحال إليه في مكتبة «علوم النسب» تحت المدخل رقم ٨٧٤، لا الاكتفاء بالمقالات الثانوية.",
+                      "branch": "gap",
+                      "placeholder": true,
+                      "children": [
+                        {
+                          "id": "dakhlallah",
+                          "nameEn": "Dakhlallah al-Saraireh",
+                          "nameAr": "دخل الله الصرايرة",
+                          "role": "Earliest firmly documented ancestor of the Mu'tah leadership line. Active early 19th century.",
+                          "roleAr": "أقدم جدٍّ موثَّق توثيقاً ثابتاً من خطّ زعامة آل مؤتة، وقد نشط في مطلع القرن التاسع عشر.",
+                          "branch": "common",
+                          "children": [
+                            {
+                              "id": "yahya",
+                              "nameEn": "Sheikh Yahya bin Dakhlallah",
+                              "nameAr": "الشيخ يحيى بن دخل الله",
+                              "role": "Member of the founding Karak Municipal Council, 1893–1897. Mukhtar of Awlad Dawud.",
+                              "roleAr": "عضوٌ في مجلس بلدية الكرك المؤسِّس، الدورة ١٨٩٣–١٨٩٧، ومختار فخذ أولاد داود.",
+                              "dates": "fl. 1893–1897",
+                              "datesAr": "نشِط في ١٨٩٣–١٨٩٧",
+                              "branch": "yahya",
+                              "children": [
+                                {
+                                  "id": "sheikh-ali",
+                                  "nameEn": "Sheikh Ali bin Yahya",
+                                  "nameAr": "الشيخ علي بن يحيى",
+                                  "role": "Inherited the mukhtarship in the 1920s. One of the most celebrated tribal-law judges (qudat 'asha'ir) in the Levant. First mayor of Mu'tah Municipality, 1969.",
+                                  "roleAr": "ورث المختارية في عشرينيات القرن العشرين، ويُعدّ من أشهر قضاة العشائر في بلاد الشام. أوّل رئيس لبلدية مؤتة عام ١٩٦٩.",
+                                  "dates": "1895–1984",
+                                  "datesAr": "١٨٩٥–١٩٨٤",
+                                  "branch": "yahya",
+                                  "children": [
+                                    {
+                                      "id": "mamdouh",
+                                      "nameEn": "Hajj Mamdouh bin Ali",
+                                      "nameAr": "الحاج ممدوح بن علي",
+                                      "role": "Jordanian army lieutenant (1941); deputy commander of the Abu Ubayda Battalion in the 1948 Palestine War; founding member of the Jordanian Muslim Brotherhood.",
+                                      "roleAr": "ملازم في الجيش الأردني منذ عام ١٩٤١، ونائب قائد كتيبة أبي عبيدة في حرب فلسطين ١٩٤٨، وأحد مؤسّسي جماعة الإخوان المسلمين في الأردن.",
+                                      "dates": "1921 – 1 March 1993",
+                                      "datesAr": "١٩٢١ – ١ آذار ١٩٩٣",
+                                      "branch": "yahya",
+                                      "children": []
+                                    },
+                                    {
+                                      "id": "sheikh-musa",
+                                      "nameEn": "Sheikh Musa bin Ali (Abu Ali)",
+                                      "nameAr": "الشيخ موسى بن علي (أبو علي)",
+                                      "role": "Public face of the Sheikh Ali branch into the 21st century. Royal Hashemite Court presented condolences on behalf of King Abdullah II and the Crown Prince at his passing.",
+                                      "roleAr": "الوجه العامّ لفرع الشيخ علي في القرن الحادي والعشرين. قدّم الديوان الملكي الهاشمي واجب العزاء لذويه باسم جلالة الملك عبد الله الثاني وسمو ولي العهد.",
+                                      "dates": "d. 17 September 2023",
+                                      "datesAr": "تُوفّي في ١٧ أيلول ٢٠٢٣",
+                                      "branch": "yahya",
+                                      "children": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "muhammad-bin-yahya",
+                                  "nameEn": "Muhammad bin Yahya",
+                                  "nameAr": "محمد بن يحيى",
+                                  "role": "Served alongside his father on the founding 1893 Karak Municipal Council.",
+                                  "roleAr": "عمل إلى جانب والده عضواً في مجلس بلدية الكرك المؤسِّس عام ١٨٩٣.",
+                                  "branch": "yahya",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "saleh",
+                              "nameEn": "Saleh bin Dakhlallah",
+                              "nameAr": "صالح بن دخل الله",
+                              "role": "Brother of Yahya bin Dakhlallah. Father of the family line for which this site is being built.",
+                              "roleAr": "شقيق الشيخ يحيى بن دخل الله، ووالد خطّ الأسرة الذي يُشيَّد هذا الموقع لأجله.",
+                              "branch": "saleh",
+                              "children": [
+                                {
+                                  "id": "saleh-placeholder",
+                                  "nameEn": "Saleh's descendants",
+                                  "nameAr": "أحفاد صالح",
+                                  "role": "To be filled in by family elders. The 2003 research monograph does not trace this line; the family's own oral history and personal records are the only source. Edit this node's `children` array in content.json to add Saleh's sons, grandsons, and living descendants.",
+                                  "roleAr": "مساحة تنتظر أن يسدّها كبار الأسرة؛ فكتاب البحث الصادر عام ٢٠٠٣ لم يتتبّع هذا الخطّ، ولا سبيل إلى استكماله إلا بالرواية الشفهية والأوراق الخاصة لدى الأسرة. لإضافة أبناء صالح وأحفاده وذرّيته من الأحياء يُعدَّل مصفوف «children» في ملف content.json.",
+                                  "branch": "saleh",
+                                  "placeholder": true,
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ali-son-of-jabr",
+              "nameEn": "Ali bin Jabr",
+              "nameAr": "علي بن جبر",
+              "role": "Sul line. Via his sons Muqbil and Salman, ancestor of the Saraireh of Duwaykhla / al-Hashemiya and of the Rawabdeh of Irbid (disputed).",
+              "roleAr": "جدّ خطّ سول؛ ومن ولدَيه مقبل وسلمان يتفرّع نسب صرايرة الدويخلة (الهاشمية حالياً) والروابدة في إربد (على خلافٍ في صحّة النسبة).",
+              "branch": "ali",
+              "children": [
+                {
+                  "id": "muqbil",
+                  "nameEn": "Muqbil",
+                  "nameAr": "مقبل",
+                  "role": "Ancestor of the Saraireh of Duwaykhla (today al-Hashemiya).",
+                  "roleAr": "جدّ صرايرة الدويخلة (المعروفة اليوم بالهاشمية).",
+                  "branch": "ali",
+                  "children": []
+                },
+                {
+                  "id": "salman-bin-ali",
+                  "nameEn": "Salman bin Ali",
+                  "nameAr": "سلمان بن علي",
+                  "role": "Left Sul in the 18th century; ancestor of the Rawabdeh (الروابدة) of Irbid — the family of former Prime Minister Abdur-Ra'uf al-Rawabdeh (1939–2023). The link is accepted by the Saraireh monograph and disputed by some Rawabdeh genealogists.",
+                  "roleAr": "غادر سول في القرن الثامن عشر، وهو جدّ عشيرة الروابدة في إربد — أسرة دولة رئيس الوزراء الأسبق عبد الرؤوف الروابدة (١٩٣٩–٢٠٢٣). وتقرّ الصلة في كتاب الصرايرة، فيما يُخالف فيها بعض نسّابة الروابدة.",
+                  "branch": "ali",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "affash",
+          "nameEn": "Affash",
+          "nameAr": "عفاش",
+          "role": "Settled in Na'ur (ناعور, southwest of Amman); founding ancestor of the Afalshat (العفالشة).",
+          "roleAr": "استقرّ في ناعور جنوب غرب عمّان، وهو الجدّ المؤسّس لعائلة العفالشة.",
+          "branch": "affash",
+          "children": [
+            {
+              "id": "afalshat",
+              "nameEn": "Afalshat of Na'ur",
+              "nameAr": "العفالشة (ناعور)",
+              "role": "Descendants of Affash. Their full lineage is outside the scope of this archive.",
+              "roleAr": "ذرّيّة عفاش، وتفصيل سلالتهم خارج نطاق هذا الأرشيف.",
+              "branch": "affash",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "year": "Pre-18th century",
+      "label": "Yemen",
+      "title": "Clan near Jabal Sarrar, Ta'izz",
+      "titleAr": "عشيرةٌ قرب جبل صرّار في تعز",
+      "description": "A nomadic clan lives around Jabal Sarrar (جبل صرار) in the Mawiya area of Ta'izz, southern Yemen. Descendants still live there today under the spelling al-Sarayira (السرايرة).",
+      "descriptionAr": "تسكن عشيرةٌ بدويةٌ منطقة جبل صرّار في ناحية ماوية من محافظة تعز في جنوب اليمن. ولا تزال ذرّيّتها قائمةً هناك إلى اليوم باسم «السرايرة»، لأنّ اللهجات الجنوبية تُبدل الصاد المفخّمة سيناً.",
+      "sources": [
+        "Al Rai",
+        "Hooxs"
+      ],
+      "labelAr": "اليمن"
+    },
+    {
+      "year": "c. 1700–1750",
+      "label": "Amlaj",
+      "title": "Northward migration to the Red Sea coast",
+      "titleAr": "الهجرة شمالاً إلى ساحل البحر الأحمر",
+      "description": "Pushed by drought and conflict, the clan settles at Amlaj (أملج) on the northern Red Sea coast in what is today Saudi Arabia's Tabuk region.",
+      "descriptionAr": "دفَع الجفافُ والنزاعاتُ العشيرةَ إلى الترحال شمالاً، فاستقرّت في أملج على الساحل الشمالي للبحر الأحمر، ضمن ما يُعرف اليوم بمنطقة تبوك في المملكة العربية السعودية.",
+      "sources": [
+        "Hooxs"
+      ],
+      "labelAr": "أملج"
+    },
+    {
+      "year": "Mid-18th century",
+      "label": "Gaza & Palestine",
+      "title": "Dispersal across Palestine",
+      "titleAr": "التفرّق في أرجاء فلسطين",
+      "description": "The clan moves to Gaza; a branch continues into Egypt while the main body disperses across Palestine, with the toponym Wadi Sarar (وادي صرار) near Lydda attributed to them.",
+      "descriptionAr": "تنتقل العشيرة إلى غزة، ثم يتوجّه بطنٌ منها إلى مصر بينما يتفرّق معظمها في سائر فلسطين. ويُنسَب إليها اسم «وادي صرار» قرب مدينة اللد، وإن كان هذا الاشتقاق محلّ خلافٍ في أدبيات الأعلام الجغرافية الفلسطينية.",
+      "sources": [
+        "Al Rai",
+        "Ahlamontada"
+      ],
+      "labelAr": "غزة وفلسطين"
+    },
+    {
+      "year": "18th century",
+      "label": "Karak",
+      "title": "Arrival in Transjordan",
+      "titleAr": "الوصول إلى شرق الأردن",
+      "description": "From Taffuh (طفوح) in the Hebron Hills, two brothers — Jabr (Abu Sharbayn) and Affash — cross into Transjordan. Affash settles in Na'ur; Jabr moves south to Karak.",
+      "descriptionAr": "من قرية طفوح في جبال الخليل يعبُر الأخَوان جبر (أبو شربين) وعفاش إلى شرق الأردن. يستقرّ عفاش في ناعور، بينما ينحدر جبر جنوباً إلى الكرك.",
+      "sources": [
+        "Al Rai",
+        "Ahlamontada"
+      ],
+      "labelAr": "الكرك"
+    },
+    {
+      "year": "18th century",
+      "label": "Karak upheaval",
+      "title": "Rising against the Imamiyya",
+      "titleAr": "الانتفاضة على «الإمامية»",
+      "description": "The Saraireh arrive during the upheaval against the Imamiyya — the local Ottoman enforcers (qudat, aghawat, tanashat, bashabisha) — and join the uprising alongside other Karak clans. When spoils are divided they receive the strip between the main Karak street and Khader Street, parts of Sayl al-Karak, and the whole of Mu'tah and the adjoining lands down to Wadi al-Hasa.",
+      "descriptionAr": "يصل الصرايرة إلى الكرك في خضمّ الانتفاضة على «الإمامية» — أي أعوان الدولة العثمانية من القضاة والأغوات والطناشة والبشابشة — فينضمّون إلى العشائر الكركية في الثورة عليهم. ولمّا قُسِّمت الغنائم نالوا الشريط الواقع بين شارع الكرك الرئيسي وشارع الخضر، وأجزاءً من سيل الكرك، وكامل مؤتة والأراضي الممتدّة منها جنوباً إلى وادي الحسا.",
+      "sources": [
+        "Al Rai",
+        "Hooxs"
+      ],
+      "labelAr": "انتفاضة الكرك"
+    },
+    {
+      "year": "1893–1897",
+      "label": "Municipal Council",
+      "labelAr": "مجلس البلدية",
+      "title": "Yahya bin Dakhlallah on the founding Karak Municipal Council",
+      "titleAr": "الشيخ يحيى بن دخل الله في مجلس بلدية الكرك المؤسِّس",
+      "description": "Sheikh Yahya bin Dakhlallah serves on the first Karak Municipal Council from 1893 to 1897 — one of the earliest expressions of Saraireh political weight in late-Ottoman Transjordan. His son Muhammad bin Yahya sits on the same early council, and Sheikh Salim bin Issa (later martyred in the 1910 revolt) joins for the following term, 1898–1902.",
+      "descriptionAr": "يجلس الشيخ يحيى بن دخل الله الصرايرة في مجلس بلدية الكرك الأوّل خلال الدورة ١٨٩٣–١٨٩٧، في دلالة مبكّرة على الثقل السياسي للصرايرة في شرق الأردن أواخر العهد العثماني. ويجلس معه ابنُه محمد بن يحيى في المجلس ذاته، فيما ينضمّ الشيخ سالم بن عيسى (الذي استُشهد لاحقاً في هيّة الكرك عام ١٩١٠) إلى الدورة التالية ١٨٩٨–١٩٠٢.",
+      "sources": [
+        "Al Rai"
+      ]
+    },
+    {
+      "year": "1895",
+      "label": "Sheikh Ali born",
+      "labelAr": "ميلاد الشيخ علي",
+      "title": "Birth of Sheikh Ali bin Yahya",
+      "description": "Sheikh Ali bin Yahya bin Dakhlallah al-Saraireh is born. He will go on to become one of the most celebrated tribal-law judges in the Levant.",
+      "sources": [
+        "Al Rai"
+      ],
+      "titleAr": "مولد الشيخ علي بن يحيى",
+      "descriptionAr": "وُلد الشيخ علي بن يحيى بن دخل الله الصرايرة في هذا العام، وسيغدو لاحقاً من أبرز قضاة العشائر في بلاد الشام."
+    },
+    {
+      "year": "4 Dec 1910",
+      "label": "Karak Revolt",
+      "labelAr": "هيّة الكرك",
+      "title": "Hayyat al-Karak — the 1910 Revolt",
+      "titleAr": "هيّة الكرك — ثورة عام ١٩١٠",
+      "description": "Hayyat al-Karak erupts on 4 December 1910, triggered by Sami Pasha's 6 November telegram to mutasarrif Muhammad Tahir Pasha demanding weapons surrender and personal registration. The Saraireh are heavily involved; the mass mobilization stages in Mu'tah before marching on Karak Castle. Ottoman suppression follows: hundreds are imprisoned and ten revolt leaders are later executed. Five Saraireh are killed in action and several imprisoned.",
+      "descriptionAr": "تندلع هيّة الكرك في الرابع من كانون الأول ١٩١٠، إثر برقية سامي باشا الموجَّهة في السادس من تشرين الثاني إلى متصرّف الكرك محمد طاهر باشا، التي طالبت بتسليم السلاح وتسجيل النفوس. وشاركت عشيرة الصرايرة مشاركةً واسعة؛ فانطلق الحشد الكبير من مؤتة قبل أن يزحف على قلعة الكرك. ثم جاء القمع العثماني بسجن المئات وإعدام عشرةٍ من قادة الثورة لاحقاً. استُشهد في المعارك خمسةٌ من الصرايرة، وسُجن عددٌ آخر.",
+      "sources": [
+        "Ahlamontada",
+        "Hooxs",
+        "Wikipedia"
+      ]
+    },
+    {
+      "year": "1920",
+      "label": "Awlad Dawud described",
+      "title": "80 houses, 30 horses",
+      "titleAr": "ثمانون بيتاً وثلاثون فرساً",
+      "description": "The Lebanese Archimandrite Boulos Salman describes the Awlad Dawud section under mukhtar Ali bin Yahya as the wealthiest of the Saraireh sub-branches — 80 houses and 30 horses, summering near Mu'tah and wintering with the Tarawneh.",
+      "descriptionAr": "يصف الأرشمندريت اللبناني بولس سلمان فخذ «أولاد داود» في مشيخة علي بن يحيى الصرايرة بأنّه أوسع فروع الصرايرة ثراءً — ثمانون بيتاً وثلاثون فرساً — يصيفون قرب مؤتة ويشتّون عند عشيرة الطراونة.",
+      "sources": [
+        "Al Rai"
+      ],
+      "labelAr": "وصف أولاد داود"
+    },
+    {
+      "year": "1921",
+      "label": "Mamdouh born",
+      "labelAr": "ميلاد ممدوح",
+      "title": "Birth of Hajj Mamdouh bin Ali",
+      "titleAr": "ميلاد الحاج ممدوح بن علي",
+      "description": "Hajj Mamdouh bin Ali bin Yahya al-Saraireh is born. He will be commissioned into the Jordanian Army in 1941 and become a founding figure of the Jordanian Muslim Brotherhood.",
+      "descriptionAr": "يُولد الحاج ممدوح بن علي بن يحيى الصرايرة. سيتخرّج ملازماً في الجيش الأردني عام ١٩٤١، ويغدو أحد مؤسِّسي جماعة الإخوان المسلمين في الأردن.",
+      "sources": [
+        "Odabasham",
+        "Ikhwan Wiki"
+      ]
+    },
+    {
+      "year": "1941",
+      "label": "Mamdouh commissioned",
+      "title": "Army commission and customs service",
+      "description": "Mamdouh bin Ali is commissioned as a Jordanian army lieutenant, later serving as a customs officer.",
+      "sources": [
+        "Odabasham"
+      ],
+      "titleAr": "تجنيد ممدوح ضابطاً وخدمته في الجمارك",
+      "descriptionAr": "يُرقَّى ممدوح بن علي ملازماً في الجيش الأردنيّ، ثمّ يعمل لاحقاً في دائرة الجمارك.",
+      "labelAr": "تخرّج ممدوح ضابطاً"
+    },
+    {
+      "year": "1944",
+      "label": "Khalid born",
+      "labelAr": "ميلاد خالد",
+      "title": "Birth of General Khalid Jamil al-Saraireh",
+      "titleAr": "ميلاد الفريق أول الركن خالد جميل الصرايرة",
+      "description": "Born in Mu'tah, he will rise to become Chairman of the Joint Chiefs of Staff of the Jordanian Armed Forces.",
+      "descriptionAr": "يُولد في مؤتة في الثالث من تشرين الأول عام ١٩٤٤، وسيبلغ لاحقاً رتبة الفريق أول الركن ورئاسة هيئة الأركان المشتركة للقوات المسلحة الأردنية.",
+      "sources": [
+        "Wikipedia",
+        "Petra"
+      ]
+    },
+    {
+      "year": "1948",
+      "label": "Palestine War",
+      "labelAr": "حرب فلسطين",
+      "title": "Abu Ubayda Battalion — Jerusalem, Ein Karem, Sur Bahir",
+      "titleAr": "كتيبة أبي عبيدة — القدس وعين كارم وصور باهر",
+      "description": "Mamdouh bin Ali serves as deputy commander of the Sariyat Abu Ubayda 'Amir bin al-Jarrah — the roughly 120-man Jordanian Muslim Brotherhood volunteer unit under Abdul-Latif Abu Qura, based in Ein Karem — fighting in Jerusalem, Ein Karem, and Sur Bahir.",
+      "descriptionAr": "يتولى الحاج ممدوح بن علي نيابة قيادة «سريّة أبي عبيدة عامر بن الجرّاح»، الوحدة التطوّعية لجماعة الإخوان المسلمين في الأردن وقوامها نحو مئةٍ وعشرين رجلاً، بقيادة الشيخ عبد اللطيف أبو قورة، ومقرّها قرية عين كارم، ويقاتل في القدس وعين كارم وصور باهر.",
+      "sources": [
+        "Odabasham",
+        "Ikhwan Wiki"
+      ]
+    },
+    {
+      "year": "1948",
+      "label": "Deir Aban",
+      "title": "Palestinian Karamleh displaced",
+      "titleAr": "تهجير الكرامة الفلسطينيين من دير أبان",
+      "description": "When Deir Aban (~25 km west of Jerusalem) is depopulated and destroyed, most of the Palestinian Karamleh (الكرامة) — a Saraireh offshoot founded by Issa Karmaliyeh — flee to Jordan. A portion resettles among their original kinsmen in Mu'tah.",
+      "descriptionAr": "حين تُهجَّر قرية دير أبان الواقعة نحو خمسة وعشرين كيلومتراً غربَ القدس وتُدمَّر، يفرّ معظم أبناء آل «الكرامة» الفلسطينيين — وهم فرع من الصرايرة أسّسه عيسى الكرملي — إلى الأردن. وتستقرّ طائفة منهم بين أنسابهم الأصليين في مؤتة.",
+      "sources": [
+        "Joir Forum"
+      ],
+      "labelAr": "دير أبان"
+    },
+    {
+      "year": "Early 1960s",
+      "label": "Mu'tah council",
+      "title": "Sheikh Ali heads the Mu'tah village council",
+      "description": "Sheikh Ali bin Yahya becomes the first head of Mu'tah's village council.",
+      "sources": [
+        "Odabasham"
+      ],
+      "titleAr": "الشيخ علي رئيساً لمجلس قرية مؤتة",
+      "descriptionAr": "يتولّى الشيخ علي بن يحيى رئاسة مجلس قرية مؤتة بوصفه أوّل رئيس له.",
+      "labelAr": "مجلس قرية مؤتة"
+    },
+    {
+      "year": "1960s",
+      "label": "Turki al-Saraireh",
+      "title": "Turki Muhammad al-Saraireh — second council head",
+      "description": "Turki Muhammad al-Saraireh serves as the second head of the Mu'tah village council.",
+      "sources": [
+        "Al Rai"
+      ],
+      "titleAr": "تركي محمد الصرايرة — ثاني رئيس للمجلس",
+      "descriptionAr": "يتولّى تركي محمد الصرايرة رئاسة مجلس قرية مؤتة بوصفه ثاني رؤسائه، خلفاً للشيخ علي.",
+      "labelAr": "تركي الصرايرة"
+    },
+    {
+      "year": "1969",
+      "label": "Mayor of Mu'tah",
+      "labelAr": "رئيس بلدية مؤتة",
+      "title": "Mu'tah Municipality established — Sheikh Ali its first mayor",
+      "titleAr": "تأسيس بلدية مؤتة — الشيخ علي أوّل رؤسائها",
+      "description": "When Mu'tah Municipality is formally established, Sheikh Ali bin Yahya returns as its first mayor.",
+      "descriptionAr": "حين تُؤسَّس بلدية مؤتة رسمياً عام ١٩٦٩، يعود الشيخ علي بن يحيى إلى قيادة الشأن المحلي رئيساً لأوّل مجلس بلدي في المدينة.",
+      "sources": [
+        "Odabasham",
+        "Al Rai"
+      ]
+    },
+    {
+      "year": "1972",
+      "label": "Karak advisory council",
+      "title": "Sheikh Ali's service ends",
+      "description": "Sheikh Ali bin Yahya, who also served on the Karak advisory council and received cases from as far as the West Bank, concludes his advisory-council role.",
+      "sources": [
+        "Odabasham"
+      ],
+      "titleAr": "نهاية خدمة الشيخ علي",
+      "descriptionAr": "يختتم الشيخ علي بن يحيى — الذي خدم أيضاً في المجلس الاستشاري للكرك، وكانت ترِده القضايا من مناطق بعيدة تصل حتى الضفّة الغربية — دوره في العمل الاستشاريّ العشائريّ.",
+      "labelAr": "المجلس الاستشاري للكرك"
+    },
+    {
+      "year": "1975",
+      "label": "Customs stand-off",
+      "title": "Mamdouh vs. PM Zaid al-Rifa'i",
+      "titleAr": "ممدوح في مواجهة رئيس الوزراء زيد الرفاعي",
+      "description": "As a customs officer, Mamdouh bin Ali refuses to waive customs duties on a shipment of the Prime Minister's suits. He is dismissed the following day — an episode repeatedly cited in Jordanian civic-integrity folklore.",
+      "descriptionAr": "يرفض الحاج ممدوح بن علي، بصفته ضابطَ جماركٍ آنذاك، إعفاء شحنةٍ من بدلات رئيس الوزراء زيد الرفاعي من الرسوم الجمركية، فيُفصَل من عمله في اليوم التالي — موقفٌ ما زال يُستشهَد به في حكايات النزاهة المدنية الأردنية.",
+      "sources": [
+        "Odabasham",
+        "Ikhwan Wiki"
+      ],
+      "labelAr": "موقف الجمارك"
+    },
+    {
+      "year": "1984",
+      "label": "Sheikh Ali dies",
+      "labelAr": "وفاة الشيخ علي",
+      "title": "Passing of Sheikh Ali bin Yahya",
+      "titleAr": "وفاة الشيخ علي بن يحيى",
+      "description": "Sheikh Ali bin Yahya dies and is buried in Mu'tah.",
+      "descriptionAr": "يُتوفَّى الشيخ علي بن يحيى بن دخل الله الصرايرة ويُوارى الثرى في مؤتة، خاتماً بذلك قرابة ستين عاماً من المكانة القضائية والاجتماعية.",
+      "sources": [
+        "Odabasham",
+        "Al Rai"
+      ]
+    },
+    {
+      "year": "1989",
+      "label": "Parliament returns",
+      "title": "Jamal al-Saraireh elected in the first restored parliament",
+      "titleAr": "انتخاب جمال الصرايرة في أول برلمان بعد عودة الحياة البرلمانية",
+      "description": "Jamal Ahmad Mufleh al-Saraireh is elected to the Jordanian House of Representatives in the first general election held after the 1989 restoration of parliamentary life.",
+      "descriptionAr": "يُنتخَب جمال أحمد مفلح الصرايرة نائباً في أوّل انتخابات عامة تعقب عودة الحياة البرلمانية في الأردن عام ١٩٨٩.",
+      "sources": [
+        "Jordan Politics"
+      ],
+      "labelAr": "عودة البرلمان"
+    },
+    {
+      "year": "1991",
+      "label": "Minister",
+      "title": "Minister of Transport & Minister of Posts and Communications",
+      "titleAr": "وزير النقل ووزير البريد والاتصالات",
+      "description": "Jamal al-Saraireh is appointed Minister of Transport and Minister of Posts and Communications in 1991, and chairs the board of the Jordan Telecommunications Corporation.",
+      "descriptionAr": "يُعيَّن جمال الصرايرة في عام ١٩٩١ وزيراً للنقل ووزيراً للبريد والاتصالات، ويرأس مجلس إدارة مؤسسة الاتصالات الأردنية.",
+      "sources": [
+        "Jordan Politics"
+      ],
+      "labelAr": "وزير"
+    },
+    {
+      "year": "1 Mar 1993",
+      "label": "Mamdouh dies",
+      "labelAr": "وفاة ممدوح",
+      "title": "Passing of Hajj Mamdouh bin Ali",
+      "titleAr": "وفاة الحاج ممدوح بن علي",
+      "description": "Hajj Mamdouh bin Ali al-Saraireh passes away on 1 March 1993, leaving a legacy that bridges the Ottoman-era judicial tradition and the 1948 Muslim Brotherhood volunteer tradition.",
+      "descriptionAr": "يُتوفّى الحاج ممدوح بن علي الصرايرة في الأوّل من آذار ١٩٩٣، تاركاً إرثاً يصل بين التقليد القضائي العشائري في العهد العثماني وتقليد التطوّع في صفوف الإخوان المسلمين في حرب عام ١٩٤٨.",
+      "sources": [
+        "Odabasham"
+      ]
+    },
+    {
+      "year": "2003",
+      "label": "Monograph published",
+      "title": "Mu'tah wa-'Ashirat al-Saraireh",
+      "description": "Sulayman Mad-Allah al-Saraireh and Mahmoud Muhammad al-Saraireh publish the tribal monograph — the single document that most published sources on the Saraireh ultimately cite.",
+      "sources": [
+        "Al Rai"
+      ],
+      "titleAr": "صدور كتاب «مؤتة وعشيرة الصرايرة»",
+      "descriptionAr": "يُصدر سليمان مدّ الله الصرايرة ومحمود محمد الصرايرة كتابهما عن العشيرة، وهو المرجع الذي تستند إليه معظم المصادر المنشورة عن الصرايرة.",
+      "labelAr": "صدور الكتاب"
+    },
+    {
+      "year": "5 Mar 2003",
+      "label": "Joint Chiefs",
+      "labelAr": "هيئة الأركان المشتركة",
+      "title": "General Khalid al-Saraireh — Chairman of the Joint Chiefs of Staff",
+      "description": "General Khalid Jamil Abdul-Mahdi al-Saraireh is appointed Chairman of the Joint Chiefs of Staff of the Jordanian Armed Forces.",
+      "sources": [
+        "Wikipedia",
+        "7iber"
+      ],
+      "titleAr": "الفريق خالد الصرايرة — رئيساً لهيئة الأركان المشتركة",
+      "descriptionAr": "يُعيَّن الفريق خالد جميل عبد المهديّ الصرايرة رئيساً لهيئة الأركان المشتركة في القوات المسلّحة الأردنيّة."
+    },
+    {
+      "year": "23 Feb 2010",
+      "label": "Stands down",
+      "title": "Khalid al-Saraireh ends his Joint Chiefs tenure",
+      "description": "General Khalid al-Saraireh concludes nearly seven years as Chairman of the Joint Chiefs.",
+      "sources": [
+        "Wikipedia"
+      ],
+      "titleAr": "خالد الصرايرة يختتم ولايته في هيئة الأركان",
+      "descriptionAr": "يُنهي الفريق خالد الصرايرة نحو سبع سنوات قضاها رئيساً لهيئة الأركان المشتركة.",
+      "labelAr": "انتهاء الولاية"
+    },
+    {
+      "year": "6 Jul 2020",
+      "label": "HEAC chair",
+      "title": "Zafer al-Saraireh — handover from Mu'tah presidency to HEAC",
+      "titleAr": "ظافر الصرايرة — من رئاسة مؤتة إلى رئاسة هيئة الاعتماد",
+      "description": "Professor Zafer Yousef al-Saraireh is named President of Jordan's Higher Education Accreditation and Quality Assurance Commission (HEAC). Mu'tah University's Board of Trustees meets the same day and assigns Dr. Youssef Ghazi al-Ja'afra as acting president beginning 7 July 2020 — marking the formal end of the Saraireh term at the head of the university on whose land the tribe lives.",
+      "descriptionAr": "يُعيَّن الأستاذ الدكتور ظافر يوسف الصرايرة رئيساً لهيئة اعتماد مؤسسات التعليم العالي وضمان جودتها. وفي اليوم نفسه يُقرِّر مجلس أمناء جامعة مؤتة تكليف الدكتور يوسف غازي الجعافرة بأعمال رئاسة الجامعة اعتباراً من السابع من تمّوز ٢٠٢٠، إيذاناً بانتهاء ولاية الصرايرة رسمياً على رأس الجامعة القائمة في أرض العشيرة.",
+      "sources": [
+        "Alghad"
+      ],
+      "labelAr": "رئاسة هيئة الاعتماد"
+    },
+    {
+      "year": "18 Nov 2020",
+      "label": "Khalid dies",
+      "labelAr": "وفاة خالد",
+      "title": "Passing of General Khalid al-Saraireh",
+      "titleAr": "وفاة الفريق أول الركن خالد الصرايرة",
+      "description": "General Khalid Jamil al-Saraireh passes away on 18 November 2020. He had also served as Commandant of the Military College at Mu'tah and as a senator in the 23rd and 24th Senates.",
+      "descriptionAr": "يُتوفَّى الفريق أول الركن خالد جميل الصرايرة في الثامن عشر من تشرين الثاني ٢٠٢٠. وكان قد شغل أيضاً منصب آمر الكلية العسكرية الملكية في مؤتة، وعضويّة مجلسَي الأعيان الثالث والعشرين والرابع والعشرين.",
+      "sources": [
+        "Wikipedia",
+        "Roya News",
+        "Petra"
+      ]
+    },
+    {
+      "year": "17 Sep 2023",
+      "label": "Sheikh Musa dies",
+      "labelAr": "وفاة الشيخ موسى",
+      "title": "Royal Court condolences at Mu'tah madafa",
+      "description": "Sheikh Musa bin Ali bin Yahya al-Saraireh (Abu Ali) passes away. Royal Hashemite Court chief Yousef Hassan al-Issawi presents condolences on behalf of King Abdullah II and the Crown Prince at the family's madafa in Mu'tah — a mark of the branch's continued first-rank standing.",
+      "sources": [
+        "Ammanvoice",
+        "Roya News"
+      ],
+      "titleAr": "تعزية الديوان الملكيّ في مضافة مؤتة",
+      "descriptionAr": "يتوفّى الشيخ موسى بن علي بن يحيى الصرايرة (أبو علي). ويُقدّم كبير الديوان الملكيّ الهاشميّ يوسف حسن العيساويّ التعزية نيابةً عن جلالة الملك عبدالله الثاني وسموّ وليّ العهد في مضافة الأسرة بمؤتة — دلالةً على المكانة المتقدّمة المتوارَثة للفرع."
+    },
+    {
+      "year": "Jul 2024",
+      "label": "HEAC renewed",
+      "labelAr": "تجديد رئاسة الهيئة",
+      "title": "Zafer al-Saraireh's HEAC presidency renewed",
+      "titleAr": "تجديد رئاسة ظافر الصرايرة لهيئة الاعتماد",
+      "description": "Jordan's Council of Ministers renews Professor Zafer Yousef al-Saraireh's appointment as President of the Higher Education Accreditation and Quality Assurance Commission (HEAC) for a further term, extending the Saraireh presence at the head of the country's higher-education quality regulator four years into his original July 2020 mandate.",
+      "descriptionAr": "يُجدِّد مجلس الوزراء الأردنيّ في تمّوز ٢٠٢٤ تعيين الأستاذ الدكتور ظافر يوسف الصرايرة رئيساً لهيئة اعتماد مؤسسات التعليم العالي وضمان جودتها لولايةٍ جديدة، امتداداً لتكليفه الأوّل في تمّوز ٢٠٢٠، وتثبيتاً لحضور الصرايرة على رأس المنظِّم الوطنيّ لجودة التعليم العالي.",
+      "sources": [
+        "Alghad",
+        "Madar Al-Saa"
+      ]
+    },
+    {
+      "year": "2024",
+      "label": "Mu'tah University VP",
+      "title": "Dr. Muhammad Sulayman — VP for Administrative Affairs",
+      "description": "Dr. Muhammad Sulayman al-Saraireh begins his term as Vice President for Administrative Affairs of Mu'tah University (2024–2026).",
+      "sources": [
+        "Mu'tah University"
+      ],
+      "titleAr": "د. محمد سليمان — نائب رئيس الجامعة للشؤون الإدارية",
+      "descriptionAr": "يبدأ الدكتور محمد سليمان الصرايرة ولايته نائباً لرئيس جامعة مؤتة للشؤون الإدارية (٢٠٢٤–٢٠٢٦).",
+      "labelAr": "نائب رئيس جامعة مؤتة"
+    },
+    {
+      "year": "2024",
+      "label": "Cadet commissioning",
+      "labelAr": "تخريج ضابط",
+      "title": "Next generation — Muhammad Ayman Salih al-Saraireh",
+      "description": "Muhammad Ayman Salih al-Saraireh is commissioned from Mu'tah, continuing the tribe's officer-training pattern across generations.",
+      "sources": [
+        "Alanbatnews"
+      ],
+      "titleAr": "الجيل القادم — محمد أيمن صالح الصرايرة",
+      "descriptionAr": "يتخرّج محمد أيمن صالح الصرايرة ضابطاً من مؤتة عام ٢٠٢٤، في امتدادٍ لنمطٍ متوارَثٍ في التكوين العسكريّ لدى الصرايرة."
+    },
+    {
+      "year": "2 Mar 2025",
+      "label": "Wadi Ibn Hammad",
+      "labelAr": "وادي ابن حماد",
+      "title": "Senator Jamal al-Saraireh opens the Wadi Ibn Hammad heritage-tourism project",
+      "titleAr": "العين جمال الصرايرة يفتتح المشروع التراثيّ السياحيّ في وادي ابن حماد",
+      "description": "Senator Jamal al-Saraireh inaugurates a heritage-tourism project in Wadi Ibn Hammad, south-west of Karak, executed by the Dar al-Karak Heritage & Tourism Society under the royal tourism-development initiatives. The ceremony is attended by governorate council head Dr. Abdullah al-Abadallah and a large gathering of Karaki dignitaries.",
+      "descriptionAr": "يفتتح العين جمال الصرايرة مشروعاً تراثياً سياحياً في وادي ابن حماد جنوب غرب الكرك، نفّذته جمعية دار الكرك التراثية السياحية ضمن المبادرات الملكيّة لتنشيط الحركة السياحية. ويحضر الافتتاح رئيس مجلس المحافظة الدكتور عبدالله العبداللات وحشدٌ من أعيان الكرك والمهتمّين بالشأنين التراثيّ والبيئيّ.",
+      "sources": [
+        "Petra",
+        "Al Rai",
+        "Addustour"
+      ]
+    },
+    {
+      "year": "2025",
+      "label": "Ibrahim's funeral",
+      "title": "Abu Mu'adh's funeral — declined U.S. ambassador",
+      "description": "The 2025 funeral of Major General (retired) Ibrahim Muhammad Khalaf al-Saraireh (\"Abu Mu'adh\") makes national news when his family publicly declines to receive the U.S. ambassador at the condolence majlis — the second such refusal by a Karaki family in a single week.",
+      "sources": [
+        "Ammanvoice",
+        "Khaberni"
+      ],
+      "titleAr": "عزاء أبي معاذ — رفض استقبال السفير الأمريكيّ",
+      "descriptionAr": "أثار عزاء اللواء المتقاعد إبراهيم محمد خلف الصرايرة (أبو معاذ) اهتماماً وطنياً عام ٢٠٢٥ حين رفضت أسرته علناً استقبال السفير الأمريكيّ في مجلس العزاء — وهي ثاني حادثة رفض من عائلة كركيّة خلال أسبوع واحد.",
+      "labelAr": "عزاء أبي معاذ"
+    },
+    {
+      "year": "2025",
+      "label": "Karak Gallery",
+      "labelAr": "جاليري الكرك",
+      "title": "Senator Jamal al-Saraireh opens Jaliri al-Karak",
+      "titleAr": "العين جمال الصرايرة يفتتح جاليري الكرك",
+      "description": "Senator Jamal al-Saraireh inaugurates Jaliri al-Karak (the Karak Gallery) at the governorate's cultural directorate — a Greater Karak Municipality project initiated by Mayor Eng. Muhammad al-Ma'ayta to support young local artists and document Karaki cultural production. The opening draws official, artistic, and community figures.",
+      "descriptionAr": "يفتتح العين جمال الصرايرة «جاليري الكرك» في مقرّ الدائرة الثقافية بالمحافظة، وهو مشروعٌ أطلقته بلدية الكرك الكبرى بقيادة رئيسها المهندس محمد المعايطة لاحتضان الفنانين الشباب وتوثيق الإنتاج الثقافي في المدينة. ويحضر الافتتاح جمعٌ من الشخصيات الرسمية والفنية والاجتماعية.",
+      "sources": [
+        "Ammonnews",
+        "Sarahanews"
+      ]
+    },
+    {
+      "year": "Nov 2025",
+      "label": "IEEE EMBS at Mu'tah",
+      "labelAr": "IEEE في مؤتة",
+      "title": "IEEE Engineering in Medicine and Biology branch opens at Mu'tah",
+      "titleAr": "افتتاح فرع هندسة الطب والأحياء (IEEE EMBS) في جامعة مؤتة",
+      "description": "Dr. Muhammad al-Saraireh, Vice President of Mu'tah University for Financial and Administrative Affairs, inaugurates the IEEE Engineering in Medicine and Biology (EMBS) student branch — hosted by the IEEE chapter at Mu'tah's Faculty of Pharmacy. Dean of Pharmacy Dr. Hayat al-Batoush emphasises the role of student branches in bridging medicine and engineering. The IEEE Jordan Section chair Dr. Musa al-Akhras and IEEE EMBS Jordan head Dr. Hisham Mawaqit also attend, with a closing tour of student technology projects.",
+      "descriptionAr": "يفتتح نائب رئيس جامعة مؤتة للشؤون المالية والإدارية الدكتور محمد الصرايرة الفرع الطلّابيّ لجمعية هندسة الطب والأحياء (IEEE EMBS) التابع لفرع الـ IEEE في كلية الصيدلة بالجامعة. وتؤكّد عميدة كلية الصيدلة الدكتورة حياة البطوش على أهمّية الفروع الطلّابية ودورها في تعزيز التكامل بين مجالَي الطب والهندسة، بحضور رئيس فرع الـ IEEE في الأردن الدكتور موسى الأخرس ونائبه الدكتور خالد جابر ومسؤول فرع الـ IEEE EMBS في الأردن الدكتور هشام مؤقت، ثم تُختم الفعالية بجولة على مشاريع طلّابية مبتكرة.",
+      "sources": [
+        "Assawsana",
+        "Alwakeelnews"
+      ]
+    },
+    {
+      "year": "2026",
+      "label": "Senate",
+      "labelAr": "مجلس الأعيان",
+      "title": "Senator Jamal al-Saraireh sits in the Jordanian Senate",
+      "description": "Senator Jamal al-Saraireh is a sitting member of the Jordanian Senate as of 2026.",
+      "sources": [
+        "Rasidnews",
+        "Jordan News Agency"
+      ],
+      "titleAr": "العين جمال الصرايرة — عضو مجلس الأعيان الأردنيّ",
+      "descriptionAr": "العين جمال الصرايرة عضوٌ حاليّ في مجلس الأعيان الأردنيّ حتى عام ٢٠٢٦."
+    }
+  ],
+  "figures": [
+    {
+      "id": "yahya-bin-dakhlallah",
+      "nameEn": "Sheikh Yahya bin Dakhlallah",
+      "nameAr": "الشيخ يحيى بن دخل الله الصرايرة",
+      "dates": "fl. 1893–1897",
+      "datesAr": "نشِط في ١٨٩٣–١٨٩٧",
+      "short": "Member of the founding Karak Municipal Council, 1893–1897.",
+      "shortAr": "عضوٌ في مجلس بلدية الكرك المؤسِّس، الدورة ١٨٩٣–١٨٩٧.",
+      "long": "Yahya bin Dakhlallah is the son of the earliest firmly documented ancestor of the Mu'tah leadership line and the father of Sheikh Ali. His seat on the first Karak Municipal Council across the 1893–1897 term stands as one of the earliest expressions of Saraireh political weight in late-Ottoman Transjordan. His own son Muhammad bin Yahya served on that same early council, and Sheikh Salim bin Issa (later martyred in the 1910 revolt) joined the next term, 1898–1902.",
+      "longAr": "الشيخ يحيى بن دخل الله الصرايرة هو ابن أقدم جدٍّ موثَّق من خطّ زعامة آل مؤتة، ووالد الشيخ علي. ويُعدّ جلوسه في مجلس بلدية الكرك الأوّل خلال الدورة ١٨٩٣–١٨٩٧ من أبكر تجلّيات الثقل السياسي للصرايرة في شرق الأردن أواخر العهد العثماني. وقد جلس معه ابنُه محمد بن يحيى في المجلس ذاته، فيما انضمّ الشيخ سالم بن عيسى (الذي استُشهد لاحقاً في هيّة الكرك عام ١٩١٠) إلى الدورة التالية ١٨٩٨–١٩٠٢.",
+      "sources": [
+        "Al Rai"
+      ]
+    },
+    {
+      "id": "sheikh-ali",
+      "nameEn": "Sheikh Ali bin Yahya",
+      "nameAr": "الشيخ علي بن يحيى الصرايرة",
+      "dates": "1895–1984",
+      "datesAr": "١٨٩٥–١٩٨٤",
+      "short": "Inherited the mukhtarship in the 1920s. First mayor of Mu'tah, 1969.",
+      "shortAr": "ورث المختارية في عشرينيات القرن العشرين. أوّل رئيس لبلدية مؤتة عام ١٩٦٩.",
+      "long": "One of the most celebrated tribal-law judges (qudat 'asha'ir) in the Levant. Classified among the qudat al-mahamil — the elite \"blood judges\" whose rulings on homicide cases were binding. Served as one of the administrative governors during the British Mandate period, with cases sent to him from as far as the West Bank. Served on the Karak advisory council until 1972. Was first head of the Mu'tah village council in the early 1960s, and returned as first mayor of Mu'tah Municipality when it was established in 1969. Died in 1984 and is buried in Mu'tah.",
+      "longAr": "يُعدّ الشيخ علي بن يحيى الصرايرة من أشهر قضاة العشائر في بلاد الشام، ويُصنَّف من قضاة المحامل — وهم النخبة الذين يُبتّ في أحكامهم قضايا الدماء فتكون ملزمة. تولّى منصب حاكم إداري في عهد الانتداب البريطاني، وكانت تَرِدُه القضايا من الضفة الغربية وغيرها. عمل عضواً في مجلس قضاء الكرك حتى عام ١٩٧٢. وترأّس مجلس قرية مؤتة في مطلع الستينيات، ثم عاد ليتولّى رئاسة بلدية مؤتة لدى تأسيسها عام ١٩٦٩ رئيساً لأوّل مجلس بلديّ فيها. تُوفي عام ١٩٨٤ ودُفن في مؤتة.",
+      "sources": [
+        "Al Rai",
+        "Odabasham",
+        "Joir Forum"
+      ]
+    },
+    {
+      "id": "mamdouh",
+      "nameEn": "Hajj Mamdouh bin Ali",
+      "nameAr": "الحاج ممدوح بن علي الصرايرة",
+      "dates": "1921 – 1 March 1993",
+      "datesAr": "١٩٢١ – ١ آذار ١٩٩٣",
+      "short": "Abu Ubayda Battalion deputy commander in 1948. Jordanian Ikhwan founder.",
+      "shortAr": "نائب قائد كتيبة أبي عبيدة في حرب عام ١٩٤٨، ومن مؤسّسي جماعة الإخوان المسلمين في الأردن.",
+      "long": "Most publicly documented son of Sheikh Ali. A Jordanian army lieutenant (commissioned 1941), later a customs officer, and most famously deputy commander of the Abu Ubayda Battalion — a Jordanian Muslim Brotherhood volunteer unit that fought in Jerusalem, Ein Karem, and Sur Bahir in the 1948 Palestine War under Abdul-Latif Abu Qura. Identified in Muslim Brotherhood sources as a founding member of the Jordanian Ikhwan and a member of its first administrative committee (then called the General Office). Celebrated his 1975 stand-off with Prime Minister Zaid al-Rifa'i — refusing to waive customs duties on the premier's suit shipment, for which he was dismissed the next day — repeatedly cited in Jordanian civic-integrity folklore.",
+      "longAr": "أكثر أبناء الشيخ علي حضوراً في السجلّ العامّ. تخرّج ملازماً في الجيش الأردني عام ١٩٤١، ثم عمل ضابطاً في الجمارك، واشتُهر بنيابة قيادة كتيبة أبي عبيدة — وهي الكتيبة التطوّعية للإخوان المسلمين في الأردن بقيادة الشيخ عبد اللطيف أبو قورة — التي قاتلت في القدس وعين كارم وصور باهر في حرب فلسطين عام ١٩٤٨. وتصفه مصادر الجماعة بأنّه من مؤسّسي الإخوان في الأردن، ومن أعضاء أوّل لجنة إدارية لها (كانت تُسمّى حينئذٍ «المكتب العام»). ويُروى في أدبيات النزاهة المدنية الأردنية موقفه الشهير عام ١٩٧٥ حين رفض إعفاء شحنة بدلات رئيس الوزراء زيد الرفاعي من الرسوم الجمركية، فأُقيل من عمله في اليوم التالي.",
+      "sources": [
+        "Odabasham",
+        "Ikhwan Wiki"
+      ]
+    },
+    {
+      "id": "sheikh-musa",
+      "nameEn": "Sheikh Musa bin Ali (Abu Ali)",
+      "nameAr": "الشيخ موسى بن علي (أبو علي) الصرايرة",
+      "dates": "d. 17 September 2023",
+      "datesAr": "تُوفّي في ١٧ أيلول ٢٠٢٣",
+      "short": "Second son of Sheikh Ali. Royal Court presented condolences at his passing.",
+      "shortAr": "الابن الثاني للشيخ علي. قدّم الديوان الملكي الهاشمي واجب العزاء عند وفاته.",
+      "long": "On his passing, the Royal Hashemite Court chief Yousef Hassan al-Issawi presented condolences on behalf of King Abdullah II and the Crown Prince at the family's madafa in Mu'tah — a mark of the branch's continued first-rank standing.",
+      "longAr": "عند وفاته قدّم رئيس الديوان الملكي الهاشمي يوسف حسن العيساوي واجب العزاء باسم جلالة الملك عبد الله الثاني وسمو ولي العهد في مضافة الأسرة في مؤتة، في دلالةٍ على الحضور الأوّل الذي يحظى به الفرع حتى اليوم.",
+      "sources": [
+        "Ammanvoice",
+        "Roya News"
+      ]
+    },
+    {
+      "id": "khalid-jamil",
+      "nameEn": "General Khalid Jamil Abdul-Mahdi al-Saraireh",
+      "nameAr": "الفريق أول الركن خالد جميل عبد المهدي الصرايرة",
+      "dates": "3 Oct 1944 – 18 Nov 2020",
+      "datesAr": "٣ تشرين أول ١٩٤٤ – ١٨ تشرين ثاني ٢٠٢٠",
+      "short": "Chairman of the Joint Chiefs of Staff, 2003–2010.",
+      "shortAr": "رئيس هيئة الأركان المشتركة الأسبق، ٢٠٠٣–٢٠١٠.",
+      "long": "Born 3 October 1944 in Mu'tah, General Khalid served as Deputy Chairman of the Joint Chiefs of Staff from 2000 before his appointment as Chairman of the Joint Chiefs of the Jordanian Armed Forces on 5 March 2003, a post he held until 23 February 2010. Earlier he was Commandant of the Military College at Mu'tah. After retirement he was appointed a senator in the 23rd and 24th Senates and received Jordanian and foreign decorations. He died on 18 November 2020.",
+      "longAr": "ولد الفريق أول الركن خالد جميل عبد المهدي الصرايرة في مؤتة في الثالث من تشرين الأول عام 1944، وشغل منصب نائب رئيس هيئة الأركان المشتركة منذ عام 2000 قبل أن يُعيَّن رئيساً لهيئة الأركان المشتركة للقوات المسلحة الأردنية في الخامس من آذار عام 2003، واستمر في المنصب حتى الثالث والعشرين من شباط عام 2010. كان قبل ذلك آمراً للكلية العسكرية الملكية في مؤتة، ثم عُيِّن عضواً في مجلسَي الأعيان الثالث والعشرين والرابع والعشرين بعد تقاعده، وقد تقلَّد عدداً من الأوسمة الأردنية والأجنبية. توفي في الثامن عشر من تشرين الثاني عام 2020.",
+      "sources": [
+        "Wikipedia",
+        "7iber",
+        "Roya News",
+        "Senate",
+        "Shahennews",
+        "Petra"
+      ]
+    },
+    {
+      "id": "ibrahim-muhammad",
+      "nameEn": "Major General Ibrahim Muhammad Khalaf al-Saraireh (Abu Mu'adh)",
+      "nameAr": "اللواء إبراهيم محمد خلف الصرايرة (أبو معاذ)",
+      "dates": "b. 1960",
+      "datesAr": "من مواليد ١٩٦٠",
+      "short": "Former Inspector General of Civil Defense.",
+      "shortAr": "المفتّش العامّ الأسبق للدفاع المدني الأردني.",
+      "long": "Retired Major General and former Inspector General of Civil Defense. His 2025 funeral made national news when his family publicly declined to receive the U.S. ambassador at the condolence majlis — the second such refusal by a Karaki family in a single week.",
+      "longAr": "لواءٌ متقاعد وشغل منصب المفتّش العامّ للدفاع المدني. وقد تصدّر عزاؤه عام ٢٠٢٥ عناوين الأخبار الوطنية حين رفضت أسرته علناً استقبال السفير الأمريكي في مجلس العزاء — في ثاني رفضٍ من نوعه لأسرةٍ كركية في أسبوعٍ واحد.",
+      "sources": [
+        "Ammanvoice",
+        "Khaberni"
+      ]
+    },
+    {
+      "id": "ghalib-qasim",
+      "nameEn": "Major General Ghalib Qasim al-Saraireh",
+      "nameAr": "اللواء غالب قاسم الصرايرة",
+      "dates": "",
+      "short": "Former Director-General of Jordanian Customs.",
+      "shortAr": "المدير العامّ الأسبق للجمارك الأردنية.",
+      "long": "Former Director-General of Jordanian Customs, continuing the Saraireh tradition of senior state service.",
+      "longAr": "تولى اللواء غالب قاسم الصرايرة منصب المدير العامّ للجمارك الأردنية، مواصلاً تقليد الصرايرة في الخدمة الرفيعة في أجهزة الدولة — وهو التقليد الذي سبقه إليه الحاج ممدوح بن علي بعمله ضابطَ جماركٍ نصف قرن قبله.",
+      "sources": [
+        "Rum Online"
+      ]
+    },
+    {
+      "id": "jamal-senator",
+      "nameEn": "Jamal Ahmad Mufleh al-Saraireh",
+      "nameAr": "العين جمال أحمد مفلح الصرايرة",
+      "dates": "MP 1989 · Minister 1991 · Senator 2026",
+      "datesAr": "نائب 1989 · وزير 1991 · عين 2026",
+      "short": "Former Deputy Prime Minister. Elected MP 1989. Minister of Transport & Communications 1991. Chairman of Arab Potash. Sitting senator.",
+      "shortAr": "نائب رئيس وزراء سابق. انتُخب نائباً عام 1989. وزير النقل والاتصالات عام 1991. رئيس مجلس إدارة شركة البوتاس العربية. عضو في مجلس الأعيان.",
+      "long": "Jamal Ahmad Mufleh al-Saraireh of Mu'tah is one of the Saraireh's most senior state servants of the past generation. Educated at Kuwait University (BA in English) with a graduate diploma in international law and relations from the University of Wales, he began his career at Saudi Aramco. On the 1989 return of parliamentary life to Jordan he was elected in the first general election; in 1991 he was appointed Minister of Transport and Minister of Posts and Communications, and chaired the board of the Jordan Telecommunications Corporation. He later served as Deputy Prime Minister and Minister of State for Prime Ministry Affairs, and as Chairman of the Arab Potash Company. He sits in the Jordanian Senate as of 2026 and was reported among the candidates considered during the September 2024 cabinet transition from the Khasawneh government to Prime Minister Ja'far Hassan.",
+      "longAr": "معالي العين جمال أحمد مفلح الصرايرة من أبناء مؤتة، وهو من أبرز رجالات الصرايرة في خدمة الدولة. درس البكالوريوس في اللغة الإنجليزية في جامعة الكويت، ونال دبلوم الدراسات العليا في القانون الدولي والعلاقات الدولية من جامعة ويلز، وبدأ حياته المهنية في شركة أرامكو السعودية. انتُخب نائباً في أول انتخابات تعقب عودة الحياة البرلمانية عام 1989، ثم تولى في عام 1991 حقيبتَي النقل والبريد والاتصالات، ورأس مجلس إدارة مؤسسة الاتصالات الأردنية. كما تولى منصب نائب رئيس الوزراء ووزير الدولة لشؤون رئاسة الوزراء، ورئاسة مجلس إدارة شركة البوتاس العربية. وهو عضو حالي في مجلس الأعيان الأردني، وأحد الأسماء التي تداولتها الصحافة مرشحاً لرئاسة الحكومة في خريف 2024 قبل تكليف الدكتور جعفر حسان.",
+      "sources": [
+        "Rasidnews",
+        "Jordan News Agency",
+        "Jordan Politics",
+        "Alqalahnews",
+        "Alghad"
+      ]
+    },
+    {
+      "id": "salim-bin-issa",
+      "nameEn": "Sheikh Salim bin Issa",
+      "nameAr": "الشيخ سالم بن عيسى الصرايرة",
+      "dates": "d. 1910",
+      "datesAr": "استُشهد عام ١٩١٠",
+      "short": "Martyr of the 1910 Karak Revolt. Sat on the early municipal council.",
+      "shortAr": "من شهداء هيّة الكرك عام ١٩١٠، وعضو في مجلس بلدية الكرك المبكّر.",
+      "long": "Sat on the founding Karak Municipal Council alongside Sheikh Yahya bin Dakhlallah. Killed in action during Hayyat al-Karak in 1910 after warning Mu'tah's residents to flee to Khanzira ahead of Ottoman reprisals.",
+      "longAr": "جلس الشيخ سالم بن عيسى الصرايرة في مجلس بلدية الكرك المؤسِّس إلى جانب الشيخ يحيى بن دخل الله. واستُشهد في هيّة الكرك عام ١٩١٠ بعد أن حذَّر أهل مؤتة ونبّههم إلى اللجوء إلى الخنزيرة توقّياً من انتقام السلطات العثمانية. ويظلّ اسمه في مقدّمة سِجِلّ الصرايرة في الذاكرة التاريخية للكرك.",
+      "sources": [
+        "Al Rai",
+        "Ahlamontada"
+      ]
+    },
+    {
+      "id": "muhammad-sulayman",
+      "nameEn": "Dr. Muhammad Sulayman al-Saraireh",
+      "nameAr": "د. محمد سليمان الصرايرة",
+      "dates": "VP 2024–",
+      "datesAr": "نائب رئيس منذ ٢٠٢٤",
+      "short": "Vice President for Financial and Administrative Affairs, Mu'tah University.",
+      "shortAr": "نائب رئيس جامعة مؤتة للشؤون المالية والإدارية.",
+      "long": "Dr. Muhammad Sulayman al-Saraireh serves as Vice President of Mu'tah University for Financial and Administrative Affairs (2024–2026). In November 2025 he inaugurated the IEEE Engineering in Medicine and Biology (EMBS) student branch at the Faculty of Pharmacy — the latest visible Saraireh academic presence on the campus that sits on the tribe's home ground.",
+      "longAr": "يشغل الدكتور محمد سليمان الصرايرة منصب نائب رئيس جامعة مؤتة للشؤون المالية والإداريّة للفترة ٢٠٢٤–٢٠٢٦. وفي تشرين الثاني ٢٠٢٥ افتتح الفرع الطلّابيّ لجمعية هندسة الطب والأحياء (IEEE EMBS) في كلية الصيدلة، مواصلاً الحضور الأكاديميّ للصرايرة في الجامعة القائمة على أرض قريتهم.",
+      "sources": [
+        "Mu'tah University",
+        "Assawsana",
+        "Alwakeelnews"
+      ]
+    },
+    {
+      "id": "zafer-yousef",
+      "nameEn": "Professor Zafer Yousef al-Saraireh",
+      "nameAr": "أ.د. ظافر يوسف الصرايرة",
+      "dates": "former President of Mu'tah University; President of HEAC since July 2020",
+      "short": "Former President of Mu'tah University; President of the Higher Education Accreditation & Quality Assurance Commission (HEAC).",
+      "long": "Career academic who rose through Mu'tah University — serving as Dean of the Faculty of Arts and then as President of the university. On 6 July 2020 he was appointed President of Jordan's Higher Education Accreditation and Quality Assurance Commission (HEAC); the Mu'tah Board of Trustees met the same day and named Dr. Youssef Ghazi al-Ja'afra acting president from the next day. In July 2024 the Council of Ministers renewed his HEAC appointment for a further term, and he continued to chair the commission into 2025. Part of the Saraireh's sustained academic presence at Mu'tah — \"literally in their village.\"",
+      "sources": [
+        "Mu'tah University",
+        "Ammonnews",
+        "Alghad",
+        "Sawaleif"
+      ],
+      "datesAr": "رئيس جامعة مؤتة الأسبق؛ رئيس هيئة اعتماد مؤسسات التعليم العالي منذ تمّوز 2020",
+      "shortAr": "رئيس جامعة مؤتة الأسبق، ورئيس هيئة اعتماد مؤسسات التعليم العالي وضمان جودتها حالياً.",
+      "longAr": "أكاديميٌّ ترقّى في جامعة مؤتة حتى تولّى عمادة كلية الآداب ثمّ رئاسة الجامعة. وفي السادس من تمّوز ٢٠٢٠ صدر قرار بتعيينه رئيساً لهيئة اعتماد مؤسسات التعليم العالي وضمان جودتها، واجتمع مجلس أمناء جامعة مؤتة في اليوم نفسه فكلّف الدكتور يوسف غازي الجعافرة بأعمال رئاسة الجامعة اعتباراً من اليوم التالي. وفي تمّوز ٢٠٢٤ جدّد مجلس الوزراء تعيينه في رئاسة الهيئة لولايةٍ جديدة، وظلّ مترئساً لمجلسها حتى عام ٢٠٢٥. يمثّل حضوراً أكاديمياً متواصلاً لأبناء الصرايرة في جامعة «تقع في قريتهم حرفياً»."
+    },
+    {
+      "id": "khalid-ahmad",
+      "nameEn": "Professor Khalid Ahmad al-Saraireh",
+      "nameAr": "أ.د. خالد أحمد الصرايرة",
+      "dates": "",
+      "short": "Twice-appointed Dean at Hashemite University.",
+      "long": "Twice-appointed Dean of the Prince Al Hussein bin Abdullah II College for Information Technology at Hashemite University.",
+      "sources": [
+        "Khaberni"
+      ],
+      "shortAr": "عُيِّن مرتين عميداً لكلية الأمير الحسين بن عبدالله الثاني لتكنولوجيا المعلومات في الجامعة الهاشمية.",
+      "longAr": "أكاديميٌّ في مجال تكنولوجيا المعلومات عُيِّن مرّتين عميداً لكلية الأمير الحسين بن عبدالله الثاني لتكنولوجيا المعلومات في الجامعة الهاشمية؛ نموذج آخر على الحضور الأكاديمي للصرايرة في الجامعات الأردنية الرسمية."
+    },
+    {
+      "id": "ibrahim-salama",
+      "nameEn": "Ibrahim Salama Mahmoud al-Saraireh",
+      "nameAr": "إبراهيم سلامة محمود الصرايرة",
+      "dates": "20th Parliament, 2024–",
+      "datesAr": "مجلس النواب العشرون، ٢٠٢٤–",
+      "short": "Second Vice President of the 20th Jordanian House of Representatives; MP for Karak.",
+      "shortAr": "النائب الثاني لرئيس مجلس النواب العشرين؛ نائب عن محافظة الكرك.",
+      "long": "Ibrahim Salama Mahmoud al-Saraireh represents Karak in the 20th Jordanian House of Representatives, elected in the September 2024 general election, and serves as the chamber's Second Vice President. His parliamentary work has centered on Karak infrastructure after the winter weather depressions, oversight of Social Security Corporation investments, and the role of Parliament in protecting public funds.",
+      "longAr": "النائب إبراهيم سلامة محمود الصرايرة هو أحد نواب محافظة الكرك في مجلس النواب الأردني العشرين الذي انتُخب في أيلول عام 2024، ويشغل منصب النائب الثاني لرئيس المجلس. تركّز نشاطه البرلماني على متابعة أوضاع البنية التحتية في الكرك عقب المنخفضات الجوية، ومراقبة استثمارات مؤسسة الضمان الاجتماعي، ودور البرلمان الدستوري في حماية المال العام.",
+      "sources": [
+        "Jordan Parliament",
+        "Sawaleif",
+        "Madar Al-Saa"
+      ]
+    },
+    {
+      "id": "abdul-salam",
+      "nameEn": "Abdul-Salam Mubarak al-Saraireh",
+      "nameAr": "عبد السلام مبارك الصرايرة",
+      "dates": "",
+      "short": "Abu Muhammad — former mayor of Mu'tah; proprietor of al-babur (the historic Mu'tah flour mill).",
+      "long": "Known locally as Abu Muhammad. Former mayor of Mu'tah and longtime proprietor of the Mu'tah flour mill (al-babur, البابور) — among the oldest mills in Karak Governorate, originally diesel-driven and converted to electricity in 1979. A key oral-history informant for twentieth-century Mu'tah.",
+      "sources": [
+        "Al Rai"
+      ],
+      "shortAr": "أبو محمد — رئيس بلدية مؤتة الأسبق، وصاحب «البابور» التاريخي في مؤتة.",
+      "longAr": "يُكنّى بأبي محمد. رئيس بلدية مؤتة الأسبق، وصاحب «البابور» — مطحنة مؤتة التاريخية، وتُعدّ من أقدم البوابير في محافظة الكرك؛ كانت تعمل بمحرّك الديزل ثم تحوّلت إلى الكهرباء عام ١٩٧٩. يُعدّ مرجعاً مهمّاً في التاريخ الشفوي لمؤتة خلال القرن العشرين."
+    },
+    {
+      "id": "turki-muhammad",
+      "nameEn": "Turki Muhammad al-Saraireh",
+      "nameAr": "تركي محمد الصرايرة",
+      "dates": "fl. 1960s",
+      "short": "Second head of the Mu'tah village council.",
+      "long": "Second head of the Mu'tah village council in the 1960s, succeeding Sheikh Ali in that role.",
+      "sources": [
+        "Al Rai"
+      ],
+      "datesAr": "نشط في ستينيات القرن العشرين",
+      "shortAr": "ثاني رئيس لمجلس قرية مؤتة.",
+      "longAr": "تولّى رئاسة مجلس قرية مؤتة في ستينيات القرن العشرين خلفاً للشيخ علي بن يحيى في هذا الموقع، قبل تحوّل المجلس إلى بلديّة مؤتة عام ١٩٦٩."
+    },
+    {
+      "id": "muhammad-ayman",
+      "nameEn": "Muhammad Ayman Salih al-Saraireh",
+      "nameAr": "محمد أيمن صالح الصرايرة",
+      "dates": "Commissioned 2024",
+      "short": "Young officer commissioned from Mu'tah in 2024.",
+      "long": "Commissioned in 2024 from Mu'tah — part of the visible continuation of the Saraireh's professional niche in Jordan's officer-training core across generations.",
+      "sources": [
+        "Alanbatnews"
+      ],
+      "datesAr": "تخرّج ضابطاً عام ٢٠٢٤",
+      "shortAr": "ضابطٌ شابّ تخرّج من مؤتة عام ٢٠٢٤.",
+      "longAr": "تخرّج ضابطاً من مؤتة عام ٢٠٢٤، ضمن الامتداد الظاهر لتخصّص الصرايرة المهنيّ في التكوين العسكري الأردنيّ جيلاً بعد جيل."
+    },
+    {
+      "id": "jaafer-saraireh",
+      "nameEn": "Prof. Jaafer al-Saraireh",
+      "nameAr": "أ.د. جعفر الصرايرة",
+      "dates": "PhD 2007",
+      "datesAr": "دكتوراه ٢٠٠٧",
+      "short": "Computer scientist at Princess Sumaya University; PhD in information security, Anglia Ruskin University, 2007.",
+      "shortAr": "أكاديميٌّ في علوم الحاسوب بجامعة الأميرة سميّة للتكنولوجيا، حاصلٌ على الدكتوراه في أمن المعلومات من جامعة أنجليا روسكِن البريطانية عام ٢٠٠٧.",
+      "long": "Member of the School of Computing Sciences at Princess Sumaya University for Technology in Amman. Took an MSc in computer science at the University of Jordan (2002), then a PhD in information security at Anglia Ruskin University in the United Kingdom (2007). Part of the academic-professional layer of the Saraireh that sits alongside the family's older judicial and military presence.",
+      "longAr": "عضوٌ في كلية الملك الحسين لعلوم الحوسبة بجامعة الأميرة سميّة للتكنولوجيا في عمّان. حصل على درجة الماجستير في علوم الحاسوب من الجامعة الأردنية عام ٢٠٠٢، ثمّ على الدكتوراه في أمن المعلومات من جامعة أنجليا روسكِن في المملكة المتّحدة عام ٢٠٠٧. ويُمثّل الطبقة الأكاديمية–المهنية من الصرايرة التي تنضاف إلى الإرث القضائي والعسكري الأقدم للأسرة.",
+      "sources": [
+        "PSUT"
+      ]
+    }
+  ],
+  "revolt1910": {
+    "intro": "The Saraireh were heavily involved in Hayyat al-Karak (حياة الكرك), the 1910 uprising against Ottoman conscription and land registration. The uprising's mass mobilization staged in Mu'tah before marching on Karak Castle.",
+    "introAr": "شاركت عشيرة الصرايرة مشاركةً واسعة في هيّة الكرك، أي انتفاضة عام ١٩١٠ على التجنيد العثماني وتدوين الأراضي، إذ انطلق الحشد الكبير من مؤتة قبل أن يزحف على قلعة الكرك.",
+    "martyrs": [
+      {
+        "nameEn": "Sheikh Salim bin Issa",
+        "nameAr": "الشيخ سالم بن عيسى",
+        "note": "Warned Mu'tah's residents to flee to Khanzira ahead of Ottoman reprisals.",
+        "noteAr": "نبّه أهل مؤتة إلى اللجوء إلى الخنزيرة توقّياً من انتقام السلطات العثمانية."
+      },
+      {
+        "nameEn": "Khalid bin Ibrahim",
+        "nameAr": "خالد بن إبراهيم",
+        "note": ""
+      },
+      {
+        "nameEn": "Sulayman bin Jadwa'",
+        "nameAr": "سليمان بن جدوع",
+        "note": ""
+      },
+      {
+        "nameEn": "Muhammad bin Salman",
+        "nameAr": "محمد بن سلمان",
+        "note": ""
+      },
+      {
+        "nameEn": "Mubarak bin Mustafa",
+        "nameAr": "مبارك بن مصطفى",
+        "note": ""
+      }
+    ],
+    "imprisoned": [
+      {
+        "nameEn": "Salama bin Mahawish",
+        "nameAr": "سلامة بن مهاوش",
+        "note": "Imprisoned.",
+        "noteAr": "سُجن."
+      },
+      {
+        "nameEn": "Awad bin Mahawish",
+        "nameAr": "عوض بن مهاوش",
+        "note": "Imprisoned.",
+        "noteAr": "سُجن."
+      },
+      {
+        "nameEn": "Mukhtar Salama bin Ibrahim",
+        "nameAr": "المختار سلامة بن إبراهيم",
+        "note": "Did long years in Ottoman jails.",
+        "noteAr": "قضى سنواتٍ طويلة في السجون العثمانية."
+      }
+    ],
+    "outro": "These names remain the Saraireh roll of honor in local historical memory.",
+    "outroAr": "تظلّ هذه الأسماء سِجِلّ شرف الصرايرة في الذاكرة التاريخية لأهل الكرك.",
+    "sources": [
+      "Al Rai",
+      "Ahlamontada",
+      "Hooxs"
+    ]
+  },
+  "fiveTribes": {
+    "intro": "Karak has long been understood through its principal tribal groupings. The Saraireh are one of these; the others, traditionally associated with the governorate, are listed below. Where the research document touches on a tribe, that context is noted; where it does not, the entry is deliberately brief.",
+    "introAr": "طالما قُرئت الكرك من خلال تشكيلاتها العشائرية الكبرى. والصرايرة إحدى هذه العشائر؛ وفيما يلي سائر العشائر المعروفة تاريخياً في المحافظة. حيث يتعرّض لها كتاب البحث تُذكَر الإشارة، وحيث لا يتعرّض لها يكون الإدخال مقتضباً بقصد.",
+    "tribes": [
+      {
+        "nameEn": "Saraireh",
+        "nameAr": "الصرايرة",
+        "note": "Concentrated in Mu'tah, Sul, and Duwaykhla (al-Hashemiya). The subject of this site.",
+        "noteAr": "يتركّز وجودهم في مؤتة وسول والدويخلة (الهاشمية). وهم موضوع هذا الموقع."
+      },
+      {
+        "nameEn": "Majali",
+        "nameAr": "المجالي",
+        "note": "One of the principal Karaki tribes. Not detailed in the research document.",
+        "noteAr": "من أبرز عشائر الكرك الكبرى. لا يتناولها كتاب البحث الأساسي بالتفصيل."
+      },
+      {
+        "nameEn": "Tarawneh",
+        "nameAr": "الطراونة",
+        "note": "The 1920 Archimandrite Boulos Salman description records the Awlad Dawud Saraireh wintering with the Tarawneh — an indication of long-standing neighborly ties.",
+        "noteAr": "يسجّل وصف الأرشمندريت بولس سلمان عام ١٩٢٠ أنّ فخذ أولاد داود من الصرايرة كان يشتّي عند الطراونة — دلالةً على جوار قديم ممتدّ."
+      },
+      {
+        "nameEn": "Ghassasinah",
+        "nameAr": "الغساسنة",
+        "note": "One of the principal Karaki tribes. Not detailed in the research document.",
+        "noteAr": "من عشائر الكرك الكبرى. لا يتناولها كتاب البحث الأساسي بالتفصيل."
+      },
+      {
+        "nameEn": "Al-'Ahmer",
+        "nameAr": "الأحمر",
+        "note": "Historically counted among Karak's principal tribes. Not detailed in the research document.",
+        "noteAr": "تُعدّ تاريخياً من عشائر الكرك الكبرى. لا يتناولها كتاب البحث الأساسي بالتفصيل."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "code": "Al Rai",
+      "nameEn": "Al-Rai Newspaper",
+      "nameAr": "صحيفة الرأي",
+      "note": "Al-Rai feature by Hazza' al-Barari on Sheikh Ali; further Al-Rai features on the Saraireh.",
+      "noteAr": "مقالة صحيفة الرأي لهزّاع البراري عن الشيخ علي، ومقالات أخرى عن الصرايرة في الصحيفة نفسها."
+    },
+    {
+      "code": "Ahlamontada",
+      "nameEn": "Ahlamontada forum threads",
+      "nameAr": "منتدى أحلى منتدى",
+      "note": "Community archive of Karak revolt and tribal history.",
+      "noteAr": "أرشيف عشائريٌّ يُعنى بثورة الكرك وتاريخ العشائر."
+    },
+    {
+      "code": "Hooxs",
+      "nameEn": "Hooxs forum threads",
+      "nameAr": "منتدى هوكس",
+      "note": "Community archive covering 1910 revolt and migration details.",
+      "noteAr": "أرشيف عشائريٌّ يتناول هيّة الكرك عام ١٩١٠ وتفاصيل الهجرة."
+    },
+    {
+      "code": "Odabasham",
+      "nameEn": "Odabasham",
+      "nameAr": "أدباء الشام",
+      "note": "Biographical coverage of Sheikh Ali, Mamdouh, and Sheikh Musa.",
+      "noteAr": "تراجم الشيخ علي والحاج ممدوح والشيخ موسى."
+    },
+    {
+      "code": "Ikhwan Wiki",
+      "nameEn": "Ikhwan Wiki",
+      "nameAr": "ويكي الإخوان",
+      "note": "Muslim Brotherhood biographical entries on Mamdouh bin Ali and the Abu Ubayda Battalion.",
+      "noteAr": "ترجمةُ الحاج ممدوح بن علي وسرية أبي عبيدة في سجلّ جماعة الإخوان المسلمين."
+    },
+    {
+      "code": "Wikipedia",
+      "nameEn": "Wikipedia (Arabic & English)",
+      "nameAr": "ويكيبيديا",
+      "note": "Entries on General Khalid Jamil al-Saraireh and related military biographies.",
+      "noteAr": "موسوعة ويكيبيديا الحرّة (بنسختيها الإنجليزية والعربية) — تُستخدم للتحقّق من التواريخ القابلة للإسناد كتعيينات رئاسة هيئة الأركان."
+    },
+    {
+      "code": "Roya News",
+      "nameEn": "Roya News",
+      "nameAr": "رؤيا الإخبارية",
+      "note": "Obituary and royal condolences coverage.",
+      "noteAr": "شبكة رؤيا الإخبارية الأردنية (royanews.tv) — تُستخدم لتراجم ومواعيد مراسم العزاء."
+    },
+    {
+      "code": "Ammanvoice",
+      "nameEn": "Ammanvoice",
+      "nameAr": "عمان فويس",
+      "note": "Coverage of Sheikh Musa's passing and the 2025 Abu Mu'adh funeral.",
+      "noteAr": "صوت عمّان (ammanvoice.com) — يُستخدم في تغطية الشأن الكركيّ والمناسبات العشائرية."
+    },
+    {
+      "code": "Khaberni",
+      "nameEn": "Khaberni",
+      "nameAr": "خبرني",
+      "note": "Coverage of the Abu Mu'adh funeral and Professor Khalid Ahmad's deanships.",
+      "noteAr": "موقع خبرني الإخباريّ الأردنيّ (khaberni.com) — يُستخدم للأخبار الوطنيّة والعشائريّة."
+    },
+    {
+      "code": "Mu'tah University",
+      "nameEn": "Mu'tah University website",
+      "nameAr": "جامعة مؤتة",
+      "note": "Administrative roster entries.",
+      "noteAr": "الموقع الرسميّ لجامعة مؤتة (mutah.edu.jo) — مرجعٌ للتعيينات الأكاديميّة في الجامعة."
+    },
+    {
+      "code": "Senate",
+      "nameEn": "Jordanian Senate records",
+      "nameAr": "مجلس الأعيان",
+      "note": "Senate membership for the 23rd and 24th Senates.",
+      "noteAr": "مجلس الأعيان الأردنيّ (senate.jo) — مرجعٌ رسميّ للأعضاء السابقين والحاليين."
+    },
+    {
+      "code": "Shahennews",
+      "nameEn": "Shahennews",
+      "nameAr": "شاهين نيوز",
+      "note": "Biographical coverage of General Khalid al-Saraireh.",
+      "noteAr": "شاهين نيوز (shahennews.com) — موقعٌ إخباريّ يُستخدم لتراجم الشخصيّات العسكريّة."
+    },
+    {
+      "code": "Rum Online",
+      "nameEn": "Rum Online",
+      "nameAr": "روم أونلاين",
+      "note": "Coverage of Jordanian Customs leadership.",
+      "noteAr": "روم أونلاين (rumonline.net) — وكالة أنباء أردنيّة، تُستخدم للسير الإدارية الرسمية."
+    },
+    {
+      "code": "Rasidnews",
+      "nameEn": "Rasid News",
+      "nameAr": "راصد نيوز",
+      "note": "Senate coverage.",
+      "noteAr": "راصد نيوز (rasidnews.com) — موقعٌ إخباريّ أردنيّ يُستخدم في رصد الشأن البرلماني والأعياني."
+    },
+    {
+      "code": "Jordan News Agency",
+      "nameEn": "Jordan News Agency (Petra)",
+      "nameAr": "وكالة الأنباء الأردنية (بترا)",
+      "note": "Official statements on Senate membership.",
+      "noteAr": "وكالة الأنباء الأردنية «بترا» (petra.gov.jo) — الوكالة الرسمية للدولة الأردنية."
+    },
+    {
+      "code": "Joir Forum",
+      "nameEn": "Joir Forum",
+      "nameAr": "منتدى جوير",
+      "note": "Coverage of the Rawabdeh link and Sheikh Ali's judicial role.",
+      "noteAr": "منتدى جور (jo1rcom.com) — أرشيف عشائريّ مفتوح."
+    },
+    {
+      "code": "7iber",
+      "nameEn": "7iber",
+      "nameAr": "7iber",
+      "note": "Feature coverage of the Joint Chiefs appointment.",
+      "noteAr": "موقع حبر الإخباريّ (7iber.com) — يقدّم تحقيقات وسرداً تاريخياً في الشأن الأردنيّ."
+    },
+    {
+      "code": "Blogger",
+      "nameEn": "Blogger / genealogy blogs",
+      "nameAr": "مدونات الأنساب",
+      "note": "Community references to Mad-Allah manuscript, olominassb genealogy library entry #874.",
+      "noteAr": "مدوّنات بلوجر (blogger.com) — تُستخدم لبعض مواضع الإسناد العشائريّ الشفويّ."
+    },
+    {
+      "code": "Google Sites",
+      "nameEn": "Google Sites pages",
+      "nameAr": "صفحات جوجل",
+      "note": "Palestinian community sites contesting the Yemeni-origin claim.",
+      "noteAr": "مواقع جوجل (sites.google.com) — تستضيف نسخاً من توثيقات مجالس الكرك."
+    },
+    {
+      "code": "Almadenahnews",
+      "nameEn": "Al-Madenah News",
+      "nameAr": "المدينة نيوز",
+      "note": "Coverage of PM Abdur-Ra'uf al-Rawabdeh and the Rawabdeh link debate.",
+      "noteAr": "المدينة نيوز (almadenahnews.com) — موقعٌ إخباريّ أردنيّ يُستخدم لتتبّع صلة الصرايرة بعشيرة الروابدة."
+    },
+    {
+      "code": "Alanbatnews",
+      "nameEn": "Al-Anbat News",
+      "nameAr": "الأنباط",
+      "note": "Coverage of the 2024 cadet commissioning.",
+      "noteAr": "الأنباط نيوز (alanbatnews.net) — موقعٌ إخباريّ أردنيّ يُستخدم لتخريج الضباط."
+    },
+    {
+      "code": "Royal Court",
+      "nameEn": "Royal Hashemite Court",
+      "nameAr": "الديوان الملكي الهاشمي",
+      "note": "Condolence statements on behalf of the King and Crown Prince.",
+      "noteAr": "الديوان الملكيّ الهاشميّ — بياناتٌ ومراسلاتٌ رسميّةٌ تُستخدم لمراسم العزاء."
+    },
+    {
+      "code": "Jordan Politics",
+      "nameEn": "Jordan Politics (jordanpolitics.org)",
+      "nameAr": "دليل الحياة السياسية في الأردن",
+      "note": "Structured biographies of Jordanian ministers and government members, including Jamal Ahmad Mufleh al-Saraireh.",
+      "noteAr": "موقع «Jordan Politics» (jordanpolitics.org) — قاعدة بيانات رسميّة للسجلّ الوزاريّ والبرلمانيّ في الأردن."
+    },
+    {
+      "code": "Petra",
+      "nameEn": "Petra — Jordan News Agency",
+      "nameAr": "وكالة الأنباء الأردنية (بترا)",
+      "note": "Official state agency. Coverage of General Khalid al-Saraireh's passing and other public appointments.",
+      "noteAr": "وكالة الأنباء الرسمية الأردنية. تغطية وفاة الفريق خالد الصرايرة وغيرها من التعيينات العامة."
+    },
+    {
+      "code": "Alghad",
+      "nameEn": "Alghad",
+      "nameAr": "جريدة الغد",
+      "note": "Profile coverage of Jamal al-Saraireh's political career; also the July 2020 Mu'tah University presidency handover to the Ja'afra acting presidency.",
+      "noteAr": "تغطية المسيرة السياسية لمعالي جمال الصرايرة؛ وكذلك تسليم رئاسة جامعة مؤتة في تمّوز ٢٠٢٠ إلى الدكتور الجعافرة بالوكالة."
+    },
+    {
+      "code": "Alqalahnews",
+      "nameEn": "Al-Qalah News",
+      "nameAr": "القلعة نيوز",
+      "note": "Reporting on 2024 cabinet transition candidates, including Jamal al-Saraireh.",
+      "noteAr": "تقارير عن مرشّحي التشكيل الحكومي لخريف ٢٠٢٤، ومنهم معالي جمال الصرايرة."
+    },
+    {
+      "code": "Jordan Parliament",
+      "nameEn": "Jordanian House of Representatives (representatives.jo)",
+      "nameAr": "مجلس النواب الأردني",
+      "note": "Official member directory; source for Ibrahim Salama al-Saraireh's parliamentary biography.",
+      "noteAr": "مجلس النواب الأردنيّ (representatives.jo) — الدليل الرسميّ لأعضاء مجلس النواب؛ مصدرٌ للنائب إبراهيم سلامة الصرايرة في المجلس العشرين."
+    },
+    {
+      "code": "Sawaleif",
+      "nameEn": "Sawaleif",
+      "nameAr": "سواليف",
+      "note": "Coverage of General Khalid al-Saraireh and parliamentary statements by Ibrahim al-Saraireh.",
+      "noteAr": "سواليف (sawaleif.com) — موقعٌ إخباريّ أردنيّ يغطّي الشأن البرلمانيّ والعشائريّ."
+    },
+    {
+      "code": "Madar Al-Saa",
+      "nameEn": "Madar Al-Saa",
+      "nameAr": "مدار الساعة",
+      "note": "News coverage of parliamentary statements by Ibrahim al-Saraireh.",
+      "noteAr": "مدار الساعة (alsaa.net) — موقعٌ إخباريّ أردنيّ تُستخدم تغطيتُه للتصريحات البرلمانيّة للنائب إبراهيم الصرايرة."
+    },
+    {
+      "code": "Ammonnews",
+      "nameEn": "Ammon News Agency",
+      "nameAr": "وكالة عمون الإخبارية",
+      "note": "Jordanian news agency (ammonnews.net) — used for academic appointments, tribal occasions, and Karak affairs.",
+      "noteAr": "وكالة الأنباء الأردنية (ammonnews.net) — مستخدمة في تتبّع التعيينات الأكاديمية والمناسبات العشائرية وشؤون الكرك."
+    },
+    {
+      "code": "PSUT",
+      "nameEn": "Princess Sumaya University for Technology",
+      "nameAr": "جامعة الأميرة سميّة للتكنولوجيا",
+      "note": "Faculty page for Prof. Jaafer al-Saraireh in the School of Computing Sciences (psut.edu.jo) — academic biographical record.",
+      "noteAr": "صفحة الهيئة التدريسية للأستاذ الدكتور جعفر الصرايرة في كلية الملك الحسين لعلوم الحوسبة (psut.edu.jo) — مرجعٌ للسيرة الأكاديمية."
+    },
+    {
+      "code": "Addustour",
+      "nameEn": "Ad-Dustour Newspaper",
+      "nameAr": "صحيفة الدستور",
+      "note": "Jordanian daily (addustour.com) — used here for March 2025 coverage of the Wadi Ibn Hammad heritage-tourism opening by Senator Jamal al-Saraireh.",
+      "noteAr": "صحيفة الدستور الأردنية اليومية (addustour.com) — استُخدمت هنا في تغطية افتتاح العين جمال الصرايرة للمشروع التراثيّ السياحيّ في وادي ابن حماد في آذار ٢٠٢٥."
+    },
+    {
+      "code": "Sarahanews",
+      "nameEn": "Saraha News",
+      "nameAr": "صراحة نيوز",
+      "note": "Jordanian news site (sarahanews.net) — used here for the opening of Jaliri al-Karak (the Karak Gallery) by Senator Jamal al-Saraireh in 2025.",
+      "noteAr": "موقع صراحة نيوز الإخباريّ الأردنيّ (sarahanews.net) — استُخدم هنا في تغطية افتتاح العين جمال الصرايرة «جاليري الكرك» عام ٢٠٢٥."
+    },
+    {
+      "code": "Assawsana",
+      "nameEn": "Assawsana",
+      "nameAr": "صحيفة السوسنة",
+      "note": "Jordanian news outlet; source for the Nov 2025 IEEE EMBS inauguration at Mu'tah University.",
+      "noteAr": "صحيفة أردنيّة؛ مصدرٌ لخبر افتتاح فرع IEEE EMBS في جامعة مؤتة في تشرين الثاني ٢٠٢٥."
+    },
+    {
+      "code": "Alwakeelnews",
+      "nameEn": "Al-Wakeel News",
+      "nameAr": "الوكيل الإخباريّ",
+      "note": "Jordanian news outlet; secondary source for the Nov 2025 IEEE EMBS inauguration at Mu'tah University.",
+      "noteAr": "موقع إخباريٌّ أردنيّ؛ مصدرٌ ثانويّ لخبر افتتاح فرع IEEE EMBS في جامعة مؤتة في تشرين الثاني ٢٠٢٥."
+    }
+  ],
+  "disputes": [
+    {
+      "title": "Yemeni vs. Palestinian origin",
+      "titleAr": "الأصل اليمني مقابل الأصل الفلسطيني",
+      "description": "The Mad-Allah/Muhammad monograph and the derivative Al-Rai features argue a Yemen-to-Palestine-to-Jordan arc. Some Palestinian informants argue the Saraireh were originally Palestinian and that the Yemeni link is an etymological coincidence. The monograph itself acknowledges both positions.",
+      "descriptionAr": "يتبنّى كتاب مدّ الله ومحمّد، وما تفرّع عنه من مقالات صحيفة الرأي، رواية المسار اليمني–الفلسطيني–الأردني. في المقابل، يرى بعض الرواة الفلسطينيين أنّ الصرايرة فلسطينيو الأصل، وأنّ التشابه مع الاسم اليمني مجرّد توارد لغوي. وقد أقرّ الكتاب نفسه بوجود الروايتين."
+    },
+    {
+      "title": "The Rawabdeh link",
+      "titleAr": "صلة الروابدة",
+      "description": "A genealogical tie to the family of Prime Minister Abdur-Ra'uf al-Rawabdeh is accepted by the Saraireh monograph but disputed by some Rawabdeh genealogists who prefer a direct 'Anazah origin.",

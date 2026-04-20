@@ -1,0 +1,1693 @@
+/* =======================================================
+   Saraireh of Karak — Heritage Site Stylesheet
+   Sandstone palette · editorial / archival aesthetic
+   All fonts are system/web-safe to avoid CDN dependency
+   ======================================================= */
+
+:root {
+  --bg: #f3ead5;
+  --bg-soft: #ede1c5;
+  --bg-deeper: #e5d4b0;
+  --ink: #3a2817;
+  --ink-soft: #5a4331;
+  --ink-faint: #7a5f47;
+  --accent: #8B1F1F;
+  --accent-soft: #a63a3a;
+  --saleh: #2d5a3d;
+  --saleh-soft: #3f7a55;
+  --saleh-bg: #e6eee1;
+  --brass: #a67c2e;
+  --brass-soft: #c29a49;
+  --brass-bg: #f5ecd4;
+  --rule: #c9b793;
+  --rule-soft: #d9c9a8;
+  --shadow: 0 10px 28px -20px rgba(58, 40, 23, 0.55);
+  --shadow-hover: 0 18px 44px -20px rgba(58, 40, 23, 0.7);
+
+  --serif:
+    "Cormorant Garamond", "EB Garamond", "Garamond", "Adobe Caslon Pro",
+    "Hoefler Text", "Times New Roman", Georgia, serif;
+  --sans:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter,
+    "Helvetica Neue", Arial, sans-serif;
+  --arabic:
+    "Amiri", "Noto Naskh Arabic", "Scheherazade New", "Traditional Arabic",
+    "Al Bayan", "Geeza Pro", serif;
+
+  --mx: clamp(1rem, 4vw, 2.5rem);
+  --maxw: 70rem;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(201, 183, 147, 0.28) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 100%, rgba(139, 31, 31, 0.06) 0%, transparent 55%);
+  background-attachment: fixed;
+}
+
+/* ===== paper-grain overlay (subtle, performant) ===== */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.35;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(122, 95, 71, 0.03) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(122, 95, 71, 0.03) 0 1px, transparent 1px 3px);
+  mix-blend-mode: multiply;
+}
+
+/* ===== NAV ===== */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(243, 234, 213, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+.nav-inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0.85rem var(--mx);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.nav-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.nav-brand .brand-ar {
+  font-family: var(--arabic);
+  color: var(--accent);
+  font-size: 1.15rem;
+}
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+.nav-links a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+  padding-bottom: 2px;
+}
+.nav-links a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 8px 10px;
+  cursor: pointer;
+  margin-left: auto;
+}
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--ink);
+}
+@media (max-width: 720px) {
+  .nav-toggle { display: flex; }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--rule-soft);
+  }
+  .nav-links.open { display: flex; }
+  .nav-inner { align-items: center; }
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(3rem, 10vh, 7rem) var(--mx);
+  overflow: hidden;
+  border-bottom: 1px solid var(--rule);
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(139, 31, 31, 0.08) 0%, transparent 60%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+}
+.paper-grain { display: none; }
+.hero-inner {
+  max-width: 48rem;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+.eyebrow {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 2rem 0;
+}
+.masthead {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0 0 1.2rem 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.08;
+}
+.masthead-en {
+  font-size: clamp(2.4rem, 7vw, 4.6rem);
+  color: var(--ink);
+}
+.masthead-ar {
+  font-family: var(--arabic);
+  font-size: clamp(2rem, 6vw, 3.8rem);
+  color: var(--accent);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.subtitle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  color: var(--ink-soft);
+  display: inline-flex;
+  gap: 0.8rem;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.subtitle [lang="ar"] {
+  font-family: var(--arabic);
+  font-style: normal;
+}
+.divider-small {
+  color: var(--accent);
+  font-size: 0.9em;
+}
+.hero-quote {
+  margin: 3rem auto 0;
+  max-width: 36rem;
+  padding: 1.5rem 1.75rem;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--serif);
+}
+.hero-quote p {
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  font-style: italic;
+  color: var(--ink);
+  margin: 0 0 0.75rem 0;
+  line-height: 1.5;
+}
+.hero-quote cite {
+  display: block;
+  font-style: normal;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+  text-transform: uppercase;
+}
+.hero-scroll {
+  margin-top: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  color: var(--ink-faint);
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+.hero-scroll .arrow {
+  font-size: 1.4rem;
+  animation: bob 2.4s ease-in-out infinite;
+}
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(6px); }
+}
+
+/* ===== GENERIC SECTION ===== */
+.section {
+  position: relative;
+  padding: clamp(3rem, 8vw, 6rem) var(--mx);
+  border-bottom: 1px solid var(--rule-soft);
+}
+.section-inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+.section-eyebrow {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--accent);
+  letter-spacing: 0.2em;
+  font-size: 1rem;
+  margin: 0 0 0.75rem 0;
+}
+.section-title {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  line-height: 1.15;
+  margin: 0 0 0.5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  color: var(--ink);
+}
+.section-title [lang="ar"] {
+  font-family: var(--arabic);
+  color: var(--accent);
+  font-size: 0.82em;
+}
+.divider {
+  text-align: left;
+  color: var(--rule);
+  letter-spacing: 1rem;
+  font-size: 0.9rem;
+  margin: 0.5rem 0 2rem 0;
+}
+.section-lede {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+  max-width: 46rem;
+  margin-bottom: 2rem;
+}
+.subhead {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem);
+  color: var(--ink);
+  margin: 2.5rem 0 0.75rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.subhead [lang="ar"] {
+  font-family: var(--arabic);
+  color: var(--accent);
+  font-size: 0.85em;
+}
+
+/* ===== ORIGINS ===== */
+.section-origins .lede {
+  font-family: var(--serif);
+  font-size: clamp(1.1rem, 1.7vw, 1.25rem);
+  line-height: 1.55;
+  color: var(--ink);
+  max-width: 48rem;
+  margin: 0 0 1.5rem 0;
+}
+.section-origins p {
+  max-width: 48rem;
+}
+.dropcap::first-letter {
+  float: left;
+  font-family: var(--serif);
+  font-size: 3.6em;
+  line-height: 0.9;
+  padding: 0.15em 0.15em 0 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+.callout {
+  background: var(--bg-soft);
+  border-left: 3px solid var(--accent);
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0 2rem 0;
+  max-width: 48rem;
+  border-radius: 2px;
+}
+.callout-label {
+  font-family: var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.7rem;
+  color: var(--accent);
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+}
+.callout p { margin: 0.25rem 0; }
+
+/* =======================================================
+   TRIBAL TREE — recursive, arbitrary depth
+   Pattern: nested <ul>/<li>, connectors via ::before/::after
+   ======================================================= */
+.section-tree {
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+}
+.tree-note {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--ink-soft);
+  margin-bottom: 2rem;
+  max-width: 52rem;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+/* horizontally-scrollable frame for deep/wide trees */
+#tree-container {
+  padding: 1rem 0.5rem 3rem;
+  overflow-x: auto;
+  overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* legend at top */
+.tree-legend {
+  display: flex;
+  gap: 1rem 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto 2.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg);
+  border: 1px solid var(--rule-soft);
+  border-radius: 4px;
+  max-width: 44rem;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+.legend-item {
+  display: inline-flex;
+  gap: 0.55rem;
+  align-items: flex-start;
+  padding: 0.25rem 0.5rem;
+  border-left: 2px solid transparent;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+.legend-item:hover { border-left-color: var(--accent); background: var(--bg-deeper); }
+.legend-label {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+.legend-label [lang="ar"] {
+  color: var(--ink-soft);
+  font-size: 0.82em;
+  opacity: 0.9;
+  margin-top: 0.12rem;
+}
+.swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 1px solid;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  box-shadow: 0 0 0 1px var(--bg), 0 1px 1px rgba(58, 40, 23, 0.08);
+}
+.swatch-common { background: var(--bg); border-color: var(--accent); }
+.swatch-yahya  { background: var(--brass-bg); border-color: var(--brass); }
+.swatch-saleh  { background: var(--saleh-bg);  border-color: var(--saleh); }
+.swatch-ali    { background: var(--bg); border-color: var(--ink-faint); }
+.swatch-affash { background: var(--bg); border-color: var(--ink-faint); }
+.swatch-gap    { background: var(--bg-deeper); border-color: var(--rule); border-style: dashed; }
+
+/* recursive ul/li tree --------------------------------- */
+.tree-ul,
+.tree-ul ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.tree-ul {
+  display: flex;
+  justify-content: center;
+  min-width: fit-content;
+  padding: 0 1rem;
+}
+.tree-ul ul {
+  display: flex;
+  justify-content: center;
+  padding-top: 28px;       /* space for the vertical connector */
+  position: relative;
+}
+.tree-ul ul::before {
+  /* vertical stem descending from the parent card to the horizontal bracket */
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 28px;
+  background: var(--rule);
+}
+/* Small decorative brass bead marking each branching point — sits at the
+   bottom of the parent trunk, where the horizontal bracket meets the vertical
+   stem. A subtle gesture that adds a dignified archival feel to the tree
+   without introducing any new palette. */
+.tree-ul ul::after {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: 50%;
+  transform: translate(-50%, 0);
+  width: 5px;
+  height: 5px;
+  background: var(--rule-soft);
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--bg);
+  pointer-events: none;
+}
+/* Branch-coloured branching bead — the ::after sits directly beneath the
+   parent card, so we tint it using the parent <li>'s branch class. Brass for
+   Yahya's line, sage for Saleh's line; the common-ancestry bead remains the
+   default sandstone. The stem (::before) picks up the same branch tint so
+   the vertical trunk reads continuously from parent card to branching bead. */
+.tree-li.branch-yahya > ul::before { background: var(--brass-soft); }
+.tree-li.branch-saleh > ul::before { background: var(--saleh-soft); }
+.tree-li.branch-yahya > ul::after {
+  background: var(--brass-bg);
+  border-color: var(--brass-soft);
+}
+.tree-li.branch-saleh > ul::after {
+  background: var(--saleh-bg);
+  border-color: var(--saleh-soft);
+}
+.tree-li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding: 28px 8px 0;
+  flex: 0 0 auto;
+}
+.tree-li::before,
+.tree-li::after {
+  /* horizontal top bracket + left-side vertical drop */
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 28px;
+  width: 50%;
+  border-top: 1px solid var(--rule);
+}
+.tree-li::before { right: 50%; }
+.tree-li::after  {
+  left: 50%;
+  border-left: 1px solid var(--rule);
+}
+/* single-child: collapse brackets into a straight trunk */
+.tree-li:only-child::before,
+.tree-li:only-child::after { display: none; }
+.tree-li:only-child { padding-top: 28px; }
+.tree-li:only-child::before {
+  display: block;
+  right: 50%;
+  border-top: none;
+  border-right: 1px solid var(--rule);
+  width: 0;
+  height: 28px;
+}
+/* clean bracket ends for first and last children */
+.tree-ul > .tree-li:first-child::before,
+.tree-li:first-child::before {
+  border: 0 none;
+}
+.tree-ul > .tree-li:last-child::after,
+.tree-li:last-child::after {
+  border: 0 none;
+}
+.tree-li:last-child::before {
+  border-right: 1px solid var(--rule);
+  border-radius: 0 6px 0 0;
+}
+.tree-li:first-child::after {
+  border-radius: 6px 0 0 0;
+}
+/* the root <li> sits alone at the top and has no incoming connector */
+.tree-ul > .tree-li { padding-top: 0; }
+.tree-ul > .tree-li::before,
+.tree-ul > .tree-li::after { display: none; }
+
+/* ---------- the card on each node ---------- */
+.tree-card {
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 0.7rem 0.95rem;
+  min-width: 11rem;
+  max-width: 15rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.tree-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent);
+}
+/* Keyboard-focus affordance matches the hover lift but keeps an accent-colored
+   ring so the current card is unambiguous during keyboard navigation. */
+.tree-card:focus-visible {
+  outline: none;
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 2px var(--accent), var(--shadow-hover);
+  border-color: var(--accent);
+}
+.tree-card.branch-yahya:focus-visible {
+  box-shadow: 0 0 0 2px var(--brass), var(--shadow-hover);
+}
+.tree-card.branch-saleh:focus-visible {
+  box-shadow: 0 0 0 2px var(--saleh), var(--shadow-hover);
+}
+.tree-card .card-ar {
+  font-family: var(--arabic);
+  color: var(--accent);
+  font-size: 1.08rem;
+  direction: rtl;
+  line-height: 1.4;
+}
+.tree-card .card-en {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ink);
+  line-height: 1.25;
+}
+/* Archival dinkus between the Arabic name and its English transliteration on
+   every tree card — three tiny centred dots that visually bind the name-pair
+   into a single header block. Kept at --rule so it recedes behind the names
+   themselves, and spaced generously with letter-spacing so it reads as a
+   manuscript-style separator rather than punctuation. */
+.tree-card .card-en::before {
+  content: "·  ·  ·";
+  display: block;
+  text-align: center;
+  color: var(--rule);
+  font-family: var(--serif);
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 0.6;
+  letter-spacing: 0.1em;
+  margin: 0.25rem 0 0.3rem;
+}
+/* Branch-coloured dinkus — brass on Yahya's line, sage on Saleh's line,
+   accent red on the root node, matching the existing connector palette. */
+.tree-card.branch-yahya .card-en::before { color: var(--brass-soft); }
+.tree-card.branch-saleh .card-en::before { color: var(--saleh-soft); }
+.tree-ul > .tree-li > .tree-card .card-en::before {
+  content: "❖";
+  color: var(--accent);
+  font-size: 0.55rem;
+  letter-spacing: 0;
+  line-height: 1;
+  margin: 0.15rem 0 0.25rem;
+}
+.tree-card .card-dates {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 0.2rem;
+  /* Tabular lining figures keep birth/death dates visually aligned across
+     neighbouring cards — a small but noticeable polish at the generation-row
+     level, where many cards render date lines of identical shape. */
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  /* Hair-line rules flanking the date give a discrete archival feel without
+     adding visual noise when no date is present (empty spans collapse). */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  align-self: center;
+}
+.tree-card .card-dates::before,
+.tree-card .card-dates::after {
+  content: "";
+  display: inline-block;
+  width: 0.9rem;
+  height: 1px;
+  background: var(--rule-soft);
+  transition: background 0.22s ease, width 0.22s ease;
+}
+.tree-card .card-dates:empty::before,
+.tree-card .card-dates:empty::after {
+  display: none;
+}
+/* On hover, the hair-line rules flanking the date widen slightly and take the
+   branch's accent colour — a quiet "you are here" polish that extends the
+   existing branch palette onto a visible part of the card chrome. Common
+   ancestors use the accent red; Yahya's line brass; Saleh's line sage. */
+.tree-card:hover .card-dates::before,
+.tree-card:hover .card-dates::after {
+  width: 1.15rem;
+  background: var(--accent);
+}
+.tree-card.branch-yahya:hover .card-dates::before,
+.tree-card.branch-yahya:hover .card-dates::after {
+  background: var(--brass);
+}
+.tree-card.branch-saleh:hover .card-dates::before,
+.tree-card.branch-saleh:hover .card-dates::after {
+  background: var(--saleh);
+}
+.tree-card .card-badge {
+  display: inline-block;
+  margin-top: 0.4rem;
+  padding: 0.14rem 0.55rem;
+  border-radius: 3px;
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-family: var(--sans);
+  color: white;
+  align-self: center;
+  /* Pressed-foil treatment — a faint inner highlight on top, a soft outer
+     shadow on the baseline, and a subtle text-shadow so the branch-tag reads
+     like a stamped foil mark rather than a flat colour fill. Transitions
+     keep the effect in sympathy with the card's own hover-lift. */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.12),
+    0 1px 1px rgba(58, 40, 23, 0.18);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.16);
+  transition: box-shadow 0.22s ease, transform 0.22s ease;
+}
+.tree-card:hover .card-badge {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.38),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.18),
+    0 2px 3px rgba(58, 40, 23, 0.22);
+  transform: translateY(-1px);
+}
+.badge-yahya { background: var(--brass); }
+.badge-saleh { background: var(--saleh); }
+.badge-gap   { background: var(--ink-faint); }
+.tree-card .card-role {
+  /* Animated reveal: max-height transition instead of display:none so the
+     role text slides open smoothly rather than snapping in. The generous
+     max-height ceiling (40rem) ensures no real role text is clipped;
+     the ease-out curve gives a natural deceleration as the panel opens,
+     and the simultaneous opacity fade prevents a harsh colour jump. */
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.32s ease-out, opacity 0.25s ease-out, border-top-color 0.22s ease;
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+  margin-top: 0.5rem;
+  font-style: italic;
+  line-height: 1.45;
+  text-align: left;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--rule-soft);
+}
+.tree-card.expanded .card-role {
+  max-height: 40rem;
+  opacity: 1;
+}
+/* Arabic role line inside tree cards — right-aligned, non-italic (Naskh reads
+   awkwardly italicised), dotted rule to softly separate from the English line
+   when both are visible, and slightly more line-height for letterforms. */
+.tree-card .card-role [lang="ar"] {
+  font-style: normal;
+  text-align: right;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  padding-top: 0.35rem;
+  border-top: 1px dotted var(--rule-soft);
+}
+/* When Arabic-only mode is on, drop the dotted rule — only one line is visible. */
+html.lang-ar .tree-card .card-role [lang="ar"] {
+  padding-top: 0;
+  border-top: none;
+  margin-top: 0;
+}
+/* Branch-aware top rule on the expanded role text — picks up the existing
+   branch palette so the divider between the name-block and the role caption
+   echoes the same colour as the card border and the connector lines. A small
+   coherence detail that ties the expanded state into the branch language
+   already established for borders, dinkus, and hovered date hairlines. */
+.tree-card.branch-yahya.expanded .card-role { border-top-color: var(--brass-soft); }
+.tree-card.branch-saleh.expanded .card-role { border-top-color: var(--saleh-soft); }
+.tree-ul > .tree-li > .tree-card.expanded .card-role { border-top-color: var(--accent); }
+
+/* ---------- expand-hint chevron ---------- */
+/* Tiny centred indicator that the card can be clicked to reveal role text.
+   Uses a Unicode triangle glyph for broad compatibility; kept very faint so
+   it recedes behind the name block and only becomes prominent when hovered.
+   Rotates 180° when the card is expanded, signalling collapse is available. */
+.card-expand-hint {
+  display: block;
+  text-align: center;
+  font-size: 0.6rem;
+  line-height: 1;
+  margin-top: 0.1rem;
+  color: var(--rule);
+  transition: transform 0.22s ease, color 0.22s ease, opacity 0.22s ease;
+  opacity: 0.7;
+  transform: rotate(0deg);
+  transform-origin: center;
+  user-select: none;
+}
+/* Use a small arrow glyph that reads cleanly at tiny sizes */
+.card-expand-hint::before { content: "▾"; }
+/* On hover: draw the chevron toward the branch colour so it responds to the
+   existing hover-lift without introducing a jarring colour change. */
+.tree-card:hover .card-expand-hint { color: var(--accent); opacity: 1; }
+.tree-card.branch-yahya:hover .card-expand-hint { color: var(--brass); }
+.tree-card.branch-saleh:hover .card-expand-hint { color: var(--saleh); }
+/* When expanded: rotate chevron upward and use the branch colour to confirm
+   the active state at a glance. */
+.tree-card.expanded .card-expand-hint {
+  transform: rotate(180deg);
+  color: var(--accent);
+  opacity: 1;
+}
+.tree-card.branch-yahya.expanded .card-expand-hint { color: var(--brass); }
+.tree-card.branch-saleh.expanded .card-expand-hint { color: var(--saleh); }
+
+/* ---------- branch variants ---------- */
+/* the root node — special treatment */
+.tree-ul > .tree-li > .tree-card {
+  border: 2px solid var(--accent);
+  background: var(--bg);
+  padding: 0.9rem 1.2rem;
+}
+.tree-ul > .tree-li > .tree-card::before,
+.tree-ul > .tree-li > .tree-card::after {
+  content: "❖";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bg);
+  color: var(--accent);
+  padding: 0 0.35rem;
+  font-size: 0.85rem;
+  line-height: 1;
+}
+.tree-ul > .tree-li > .tree-card::before { top: -0.55rem; }
+/* mirror fleuron at the bottom of the root card — caps the descending trunk
+   line with a matching ornament so the root sits in balanced manuscript-style
+   framing. Raised z-index keeps it above the UL trunk connector. */
+.tree-ul > .tree-li > .tree-card::after {
+  bottom: -0.55rem;
+  z-index: 2;
+}
+/* Inner hair-line cartouche on the root card only — a faint inset rule floats
+   a few pixels inside the existing 2px accent border, drawing a double-frame
+   manuscript cartouche unique to the "earliest named ancestor" node. Done
+   purely with an inset box-shadow so it naturally follows the card's border-
+   radius and adds no DOM, no new palette tokens, and no clickable surface. */
+.tree-ul > .tree-li > .tree-card {
+  box-shadow:
+    inset 0 0 0 1px rgba(243, 234, 213, 0.92),
+    inset 0 0 0 2px rgba(139, 31, 31, 0.32),
+    var(--shadow);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.22s ease,
+    border-color 0.2s ease;
+}
+/* On root-card hover and focus, the inner rule deepens from brass-faint toward
+   full accent red, echoing the outer-border hover state the rest of the tree
+   already has. */
+.tree-ul > .tree-li > .tree-card:hover {
+  box-shadow:
+    inset 0 0 0 1px rgba(243, 234, 213, 0.95),
+    inset 0 0 0 2px rgba(139, 31, 31, 0.55),
+    var(--shadow-hover);
+}
+.tree-ul > .tree-li > .tree-card:focus-visible {
+  box-shadow:
+    inset 0 0 0 1px rgba(243, 234, 213, 0.95),
+    inset 0 0 0 2px rgba(139, 31, 31, 0.6),
+    0 0 0 2px var(--accent),
+    var(--shadow-hover);
+}
+/* Yahya's line — brass accent */
+.tree-card.branch-yahya {
+  border-color: var(--brass);
+  background: var(--brass-bg);
+}
+.tree-card.branch-yahya .card-ar { color: var(--brass); }
+.tree-card.branch-yahya:hover { border-color: var(--brass-soft); }
+/* Saleh's line — sage green */
+.tree-card.branch-saleh {
+  border-color: var(--saleh);
+  background: var(--saleh-bg);
+}
+.tree-card.branch-saleh .card-ar { color: var(--saleh); }
+.tree-card.branch-saleh:hover { border-color: var(--saleh-soft); }
+/* Saleh placeholder — dashed border, louder */
+.tree-card.branch-saleh.is-placeholder {
+  border-style: dashed;
+  border-width: 2px;
+}
+/* Ali bin Jabr and Affash — neutral */
+.tree-card.branch-ali,
+.tree-card.branch-affash { background: var(--bg); border-color: var(--ink-faint); }
+/* Gap-in-record node */
+.tree-card.branch-gap,
+.tree-card.branch-gap.is-placeholder {
+  background: var(--bg-deeper);
+  border-style: dashed;
+  color: var(--ink-soft);
+}
+.tree-card.branch-gap .card-en { color: var(--ink-soft); }
+
+/* Saleh-line connector lines become sage green */
+.tree-li.branch-saleh > ul::before,
+.tree-li.branch-saleh::before,
+.tree-li.branch-saleh::after,
+.tree-li.branch-saleh:only-child::before {
+  border-color: var(--saleh) !important;
+}
+/* Yahya-line connectors become brass */
+.tree-li.branch-yahya > ul::before,
+.tree-li.branch-yahya::before,
+.tree-li.branch-yahya::after,
+.tree-li.branch-yahya:only-child::before {
+  border-color: var(--brass) !important;
+}
+
+/* responsive: smaller cards on narrow screens */
+@media (max-width: 720px) {
+  .tree-card { min-width: 9.5rem; max-width: 12rem; padding: 0.6rem 0.8rem; }
+  .tree-card .card-ar { font-size: 1rem; }
+  .tree-card .card-en { font-size: 0.88rem; }
+  .tree-ul ul { padding-top: 22px; }
+  .tree-ul ul::before { height: 22px; }
+  .tree-li { padding-top: 22px; padding-left: 4px; padding-right: 4px; }
+  .tree-li::before, .tree-li::after { height: 22px; }
+  .tree-li:only-child::before { height: 22px; }
+}
+
+/* =======================================================
+   HISTORIC CONTEXT — era cards on a vertical spine
+   ======================================================= */
+.section-context {
+  background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg) 100%);
+}
+.eras {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+  position: relative;
+}
+.eras::before {
+  content: "";
+  position: absolute;
+  left: 7.5rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 1px;
+  background: linear-gradient(180deg, transparent 0%, var(--rule) 10%, var(--rule) 90%, transparent 100%);
+}
+@media (max-width: 720px) {
+  .eras::before { left: 1rem; }
+}
+.era {
+  position: relative;
+  padding: 0.5rem 0 2rem 9.5rem;
+  max-width: 48rem;
+}
+@media (max-width: 720px) {
+  .era { padding-left: 3rem; }
+}
+.era::before {
+  /* era dot */
+  content: "";
+  position: absolute;
+  left: calc(7.5rem - 6px);
+  top: 1.15rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--brass);
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 0 1px var(--brass);
+}
+@media (max-width: 720px) {
+  .era::before { left: calc(1rem - 6px); }
+}
+.era-label {
+  position: absolute;
+  left: 0;
+  top: 1.05rem;
+  width: 6.5rem;
+  text-align: right;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--brass);
+  font-weight: 600;
+}
+@media (max-width: 720px) {
+  .era-label { display: none; }
+}
+.era-period {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  background: var(--bg-deeper);
+  padding: 0.15rem 0.55rem;
+  border-radius: 2px;
+  margin-bottom: 0.5rem;
+}
+.era-title {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--ink);
+  margin: 0 0 0.5rem 0;
+  line-height: 1.25;
+}
+.era-body {
+  font-family: var(--serif);
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.65;
+  font-size: 1rem;
+}
+
+/* =======================================================
+   MIGRATION MAP
+   ======================================================= */
+.section-map {
+  background: var(--bg);
+}
+.map-frame {
+  background: var(--bg-soft);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin: 1rem 0 1.5rem;
+  max-width: 44rem;
+  box-shadow: var(--shadow);
+}
+.migration-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  color: var(--ink);
+}
+.migration-svg .compass text {
+  font-family: var(--serif);
+  font-weight: 600;
+}
+.migration-svg .mig-path {
+  stroke: var(--accent);
+  stroke-width: 0.5;
+  stroke-dasharray: 1.2 1;
+  opacity: 0.85;
+  fill: none;
+}
+.migration-svg .mig-halo {
+  fill: var(--accent);
+  opacity: 0.18;
+}
+.migration-svg .mig-dot {
+  fill: var(--accent);
+}
+.migration-svg .mig-label {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 2.8px;
+  fill: var(--ink);
+}
+.migration-svg .mig-num {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 3.2px;
+  fill: var(--brass);
+}
+.map-legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.6rem;
+  counter-reset: mapstep;
+}
+.map-legend-item {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.65rem 0.9rem;
+  background: var(--bg);
+  border: 1px solid var(--rule-soft);
+  border-radius: 3px;
+}
+.map-legend-num {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--accent);
+  flex-shrink: 0;
+  width: 1.4rem;
+  text-align: center;
+}
+.map-legend-body { display: flex; flex-direction: column; gap: 0.1rem; }
+.map-legend-name {
+  font-family: var(--serif);
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+.map-legend-name-ar {
+  font-family: var(--arabic);
+  color: var(--accent);
+  direction: rtl;
+  font-size: 0.95rem;
+}
+.map-legend-period-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+}
+.map-legend-period {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.map-legend-period-ar {
+  font-family: var(--arabic);
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+  direction: rtl;
+}
+.map-legend-desc {
+  font-family: var(--serif);
+  font-size: 0.82rem;
+  color: var(--ink-mid, #6b5740);
+  line-height: 1.5;
+  margin-top: 0.3rem;
+  border-top: 1px solid var(--rule-soft);
+  padding-top: 0.3rem;
+}
+.map-legend-desc-ar {
+  font-family: var(--arabic);
+  font-size: 0.85rem;
+  color: var(--ink-mid, #6b5740);
+  line-height: 1.7;
+  direction: rtl;
+  text-align: right;
+  margin-top: 0.15rem;
+}
+/* Hover accent on migration legend items — left border glows accent red */
+.map-legend-item {
+  transition: border-left-color 0.2s ease, box-shadow 0.2s ease;
+}
+.map-legend-item:hover {
+  border-left: 2px solid var(--accent);
+  box-shadow: 0 2px 8px -3px rgba(139, 31, 31, 0.18);
+}
+
+/* =======================================================
+   HERO enhancements — decorative frame corners & fleurons
+   ======================================================= */
+.hero-frame {
+  position: absolute;
+  inset: 1.25rem;
+  pointer-events: none;
+  color: var(--brass);
+  opacity: 0.55;
+}
+.hero-corner {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+}
+.hero-corner.tl { top: 0; left: 0; }
+.hero-corner.tr { top: 0; right: 0; transform: scaleX(-1); }
+.hero-corner.bl { bottom: 0; left: 0; transform: scaleY(-1); }
+.hero-corner.br { bottom: 0; right: 0; transform: scale(-1, -1); }
+@media (max-width: 640px) {
+  .hero-corner { width: 36px; height: 36px; }
+  .hero-frame { inset: 0.75rem; }
+}
+.fleuron {
+  display: block;
+  margin: 1.5rem auto;
+  width: min(18rem, 70%);
+  height: auto;
+  color: var(--brass);
+  opacity: 0.8;
+}
+.fleuron.flip { transform: scaleY(-1); margin-top: 1.5rem; margin-bottom: 2rem; }
+
+.brand-mark {
+  display: inline-flex;
+  color: var(--accent);
+  margin-right: 0.15rem;
+}
+
+/* =======================================================
+   LANGUAGE TOGGLE (EN / Both / AR)
+   ======================================================= */
+.lang-toggle {
+  display: inline-flex;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  margin-left: 0.75rem;
+  flex-shrink: 0;
+}
+.lang-toggle button {
+  background: transparent;
+  border: none;
+  padding: 0.42rem 0.7rem;
+  cursor: pointer;
+  color: var(--ink-soft);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  border-right: 1px solid var(--rule-soft);
+  transition: background 0.15s, color 0.15s;
+  line-height: 1;
+}
+.lang-toggle button:last-child { border-right: none; }
+.lang-toggle button:hover:not([aria-pressed="true"]) {
+  background: var(--bg-deeper);
+  color: var(--ink);
+}
+.lang-toggle button[aria-pressed="true"] {
+  background: var(--accent);
+  color: white;
+}
+.lang-toggle button[lang="ar"] {
+  font-family: var(--arabic);
+  font-size: 1rem;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+}
+@media (max-width: 720px) {
+  .lang-toggle { margin-left: 0; margin-top: 0.5rem; }
+}
+
+/* ----- visibility rules driven by <html> class ----- */
+html.lang-en [lang="ar"],
+html.lang-en [data-lang="ar"] {
+  display: none !important;
+}
+html.lang-ar [data-lang="en"] {
+  display: none !important;
+}
+
+/* in AR-only mode, promote Arabic to primary size so it reads well */
+html.lang-ar .tree-card .card-ar { font-size: 1.15rem; font-weight: 600; }
+html.lang-ar .section-title [lang="ar"] { font-size: 1em; color: var(--ink); }
+html.lang-ar .subhead [lang="ar"] { font-size: 1em; color: var(--ink); }
+html.lang-ar .figure-card .f-ar { font-size: 1.25rem; }
+html.lang-ar .revolt-subhead [lang="ar"] { font-size: 1.3rem; color: var(--accent); }
+
+/* show the "Arabic pending" notice only in AR mode */
+.ar-pending { display: none; }
+html.lang-ar .ar-pending {
+  display: block;
+  font-family: var(--arabic);
+  font-style: normal;
+  color: var(--ink-faint);
+  font-size: 0.88rem;
+  border-top: 1px dashed var(--rule);
+  padding-top: 0.6rem;
+  margin-top: 0.4rem;
+  opacity: 0.85;
+}
+
+/* in AR-only mode, hide English spans that live inside bilingual headings
+   (they sit as the first <span> next to an explicit lang="ar" sibling) */
+html.lang-ar .section-title > span:not([lang="ar"]),
+html.lang-ar .subhead > span:not([lang="ar"]),
+html.lang-ar .revolt-subhead > span:not([lang="ar"]),
+html.lang-ar .masthead-en,
+html.lang-ar .subtitle > span:not([lang="ar"]):not(.divider-small),
+html.lang-ar .subtitle > .divider-small,
+html.lang-ar .eyebrow,
+html.lang-ar .hero-scroll,
+html.lang-ar .footer-line:first-of-type > span:not([lang="ar"]),
+html.lang-ar .footer-small,
+html.lang-ar .brand-en {
+  display: none !important;
+}
+
+/* In AR-only mode, promote bilingual section-lede and hero Arabic to block
+   typography so it reads as body copy, not a caption. */
+html.lang-ar .section-lede [lang="ar"],
+html.lang-ar .section-lede-ar {
+  display: block;
+  font-family: var(--arabic);
+  text-align: right;
+  font-size: 1.02em;
+}
+html.lang-ar .hero-quote p[lang="ar"],
+html.lang-ar .hero-quote-ar {
+  font-family: var(--arabic);
+  text-align: right;
+}
+html.lang-ar .hero-quote .hero-cite-ar {
+  display: block;
+  font-family: var(--arabic);
+  text-align: right;
+}
+
+/* In EN-only mode, hide standalone Arabic nav links / brand */
+html.lang-en .brand-ar {
+  display: none !important;
+}
+
+/* In AR-only mode, shift section ordering/titles to feel right-leaning */
+html.lang-ar .section-title,
+html.lang-ar .subhead,
+html.lang-ar .revolt-subhead {
+  text-align: right;
+  align-items: flex-end;
+}
+html.lang-ar .divider {
+  text-align: right;
+}
+
+/* ===== TIMELINE ===== */
+.timeline-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+}
+.timeline-list::before {
+  content: "";
+  position: absolute;
+  left: 6rem;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  /* Tapered ink rail — the vertical line of the timeline now fades to the
+     page background at the very top and bottom instead of terminating with
+     a hard stop, giving it the feel of a hand-drawn archival rule. The
+     middle ~92% stays at full --rule opacity so readability is unchanged
+     for every interior timeline entry. */
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    var(--rule) 4%,
+    var(--rule) 96%,
+    transparent 100%
+  );
+}
+@media (max-width: 640px) {
+  .timeline-list::before { left: 1.5rem; }
+}
+.t-item {
+  position: relative;
+  padding: 1.25rem 0 1.25rem 8rem;
+  border-bottom: 1px solid var(--rule-soft);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.t-item:last-child { border-bottom: none; }
+.t-item:hover { background: rgba(139, 31, 31, 0.03); }
+@media (max-width: 640px) {
+  .t-item { padding-left: 3rem; }
+}
+.t-year {
+  position: absolute;
+  left: 0;
+  top: 1.3rem;
+  width: 5.2rem;
+  text-align: right;
+  font-family: var(--serif);
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+@media (max-width: 640px) {
+  .t-year {
+    width: auto;
+    position: static;
+    display: block;
+    text-align: left;
+    margin-bottom: 0.35rem;
+  }
+}
+.t-dot {
+  position: absolute;
+  left: calc(6rem - 5px);
+  top: 1.6rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+  box-shadow:
+    0 0 0 3px var(--bg),
+    0 1px 2px rgba(58, 40, 23, 0.25),
+    inset 0 1px 1px rgba(58, 40, 23, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  z-index: 2;
+}
+.t-item:hover .t-dot {
+  transform: scale(1.12);
+  box-shadow:
+    0 0 0 3px var(--bg),
+    0 0 0 5px rgba(139, 31, 31, 0.14),
+    0 1px 3px rgba(58, 40, 23, 0.3);
+}
+.t-item.open .t-dot {
+  background: var(--accent);
+  box-shadow:
+    0 0 0 3px var(--bg),
+    0 0 0 5px rgba(139, 31, 31, 0.18),
+    inset 0 1px 1px rgba(255, 255, 255, 0.25);
+}
+@media (max-width: 640px) {
+  .t-dot { left: calc(1.5rem - 5px); top: 1.55rem; }
+}
+.t-title {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.t-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  font-family: var(--sans);
+  font-weight: 500;
+  background: var(--bg-deeper);
+  padding: 0.15rem 0.55rem;
+  border-radius: 2px;
+}
+.t-body {
+  display: none;
+  margin-top: 0.6rem;
+  font-size: 0.96rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  max-width: 46rem;
+}
+.t-item.open .t-body { display: block; }
+.t-item.open {
+  background: rgba(139, 31, 31, 0.03);
+}
+
+/* Open-row typographic cues — quiet, palette-consistent. When a timeline
+   entry is expanded, the year gains a hair-line brass/red underline so the
+   expanded anchor reads as a two-part mark (the accent dot + the underlined
+   year), and the meta label picks up a 2px accent left edge so the pill
+   sits as an active tag rather than a neutral chip. Both transitions use
+   the same 0.2s ease fade as the timeline dot, so the open state reads as
+   one coordinated lift. Zero new colour tokens. */
+.t-year {
+  border-bottom: 1px solid transparent;
+  padding-bottom: 0.15rem;
+  transition: border-bottom-color 0.2s ease, color 0.2s ease;
+}
+.t-item.open .t-year {
+  border-bottom-color: var(--accent);
+}
+.t-label {
+  border-left: 2px solid transparent;
+  transition: border-left-color 0.2s ease, background 0.2s ease;
+}
+.t-item.open .t-label {
+  border-left-color: var(--accent);
+  background: var(--bg);
+}
+.t-sources {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+  font-style: italic;
+}
+.t-sources span {
+  background: var(--bg-deeper);
+  padding: 0.1rem 0.4rem;
+  border-radius: 2px;
+  margin-right: 0.35rem;
+  display: inline-block;
+  font-style: normal;
+}
+
+/* ===== FIGURES ===== */
+.figure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1.25rem;
+}
+.figure-card {
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-left: 2px solid transparent;
+  border-radius: 4px;
+  padding: 1.2rem 1.3rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, border-left-color 0.25s;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+.figure-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent);
+  border-left-color: var(--accent);
+}
+.figure-card .f-ar {
+  font-family: var(--arabic);
+  color: var(--accent);
+  font-size: 1.18rem;
+  margin: 0;
+  direction: rtl;
+  line-height: 1.4;
+}
+.figure-card .f-en {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--ink);
+  margin: 0.2rem 0 0.25rem 0;
+  line-height: 1.25;
+}
+.figure-card .f-dates {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0.1rem 0 0.75rem 0;
+  padding-top: 0.35rem;
+  font-family: var(--sans);
+  position: relative;
+  border-top: 1px dotted var(--rule-soft);
+}
+.figure-card:hover .f-dates {
+  color: var(--ink-soft);
+  border-top-color: var(--rule);
+}
+.figure-card .f-short {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--ink-soft);
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* ===== REVOLT ===== */
+.section-revolt {
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+  position: relative;
+}
+.revolt-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+@media (max-width: 640px) {
+  .revolt-columns { grid-template-columns: 1fr; }
+}
+.revolt-subhead {
+  font-family: var(--serif);
+  font-weight: 500;
+  color: var(--accent);
+  margin: 0 0 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 1.3rem;
+}
+.revolt-subhead [lang="ar"] {
+  font-family: var(--arabic);
+  font-size: 1.1rem;
+}
+.revolt-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.revolt-list li {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.revolt-list li:last-child { border-bottom: none; }
+.revolt-list .r-en {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--ink);
+  display: block;
+}
+.revolt-list .r-ar {
+  font-family: var(--arabic);
+  font-size: 1.05rem;
+  color: var(--accent);
+  display: block;
+  direction: rtl;
+  margin-top: 0.15rem;
+}
+.revolt-list .r-note {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  font-style: italic;
+  line-height: 1.5;
+}
+.revolt-outro {
+  margin-top: 2rem;
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--ink-soft);
+  padding: 1rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+/* ===== FIVE TRIBES ===== */
+.tribe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+.tribe-card {
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius:  3px;
+  padding: 1rem 1.1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.tribe-card:hover {
+  border-color: var(--rule);
+  box-shadow: 0 1px 3px rgba(58, 40, 23, 0.08);
+  transform: translateY(-1px);
+}
+.tribe-card.primary {
+  border-color: var(--accent);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.tribe-card .tribe-en {
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 0.15rem 0;
+  letter-spacing: 0.01em;
+}
+.tribe-card .tribe-ar {
+  font-family: var(--arabic);
+  font-size: 1.05rem;
+  color: var(--accent);
+  margin: 0 0 0.55rem 0;
+  direction: rtl;
+  text-align: right;
+}
+.tribe-card .tribe-note {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+  margin: 0.3rem 0 0 0;
+}
+.tribe-card .tribe-note[lang="ar"] {
+  font-family: var(--arabic);
+  direction: rtl;
+  text-align: right;
+  color: var(--ink);
+}
